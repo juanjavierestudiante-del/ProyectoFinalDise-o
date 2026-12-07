@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# Presentación académica del proyecto de Análisis y Diseño de Sistemas.

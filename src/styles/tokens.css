@@ -1,0 +1,45 @@
+:root {
+  --ink: #110f0d;
+  --ink-2: #1b1714;
+  --ink-3: #241f1a;
+  --paper: #f6f1e7;
+  --paper-2: #efe7d8;
+  --paper-3: #e7dcc9;
+  --terracotta: #b85832;
+  --terracotta-2: #d06a42;
+  --terracotta-ink: #9c4528;
+  --terracotta-strong: #a94e2c;
+  --gold: #c8964e;
+  --gold-2: #e0b56b;
+  --gold-ink: #7a5a22;
+  --muted: #6f655c;
+  --muted-light: #a79a8c;
+  --line: rgba(17, 15, 13, 0.14);
+  --line-strong: rgba(17, 15, 13, 0.28);
+  --line-light: rgba(246, 241, 231, 0.16);
+  --font-display: 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  --container: 1440px;
+  --gutter: clamp(20px, 4vw, 64px);
+  --section-y: clamp(72px, 11vw, 160px);
+  --radius: 4px;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --shadow-soft: 0 24px 70px rgba(17, 15, 13, 0.12);
+  --shadow-dark: 0 30px 90px rgba(0, 0, 0, 0.45);
+}
+
+.theme-dark {
+  --paper: #110f0d;
+  --paper-2: #1b1714;
+  --paper-3: #241f1a;
+  --ink: #f6f1e7;
+  --ink-2: #efe7d8;
+  --ink-3: #e7dcc9;
+  --muted: #a79a8c;
+  --muted-light: #7d7167;
+  --line: rgba(246, 241, 231, 0.14);
+  --line-strong: rgba(246, 241, 231, 0.3);
+  --line-light: rgba(246, 241, 231, 0.16);
+}
