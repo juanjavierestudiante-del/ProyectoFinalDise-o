@@ -40,18 +40,28 @@ await page.getByRole('button', { name: /Introducción/i }).first().click()
 await page.waitForTimeout(1000)
 await page.screenshot({ path: `${OUT}/01b-intro.png` })
 
+await page.getByRole('button', { name: 'Leer Parte I completa', exact: true }).click()
+await page.waitForTimeout(600)
+report.part1Tables = await page.locator('[role="dialog"] table').count()
+await page.keyboard.press('Escape')
+await page.waitForTimeout(300)
+
 await page.getByRole('button', { name: /Marco Teórico/i }).first().click()
 await page.waitForTimeout(1000)
 await page.screenshot({ path: `${OUT}/01c-theory.png` })
 
 await page.getByRole('button', { name: /Estructurado/i }).first().click()
 await page.getByRole('menuitem', { name: /Modelo de comportamiento y datos/i }).click()
-await page.waitForTimeout(1200)
-report.structuredTab = await page
-  .getByRole('tab', { name: 'Modelo de comportamiento y datos' })
-  .getAttribute('aria-selected')
+const structuredTab = page.getByRole('tab', { name: 'Modelo de comportamiento y datos' })
+await structuredTab.waitFor({ state: 'visible' })
+if ((await structuredTab.getAttribute('aria-selected')) !== 'true') {
+  await structuredTab.click()
+}
+await page.waitForTimeout(800)
+report.structuredTab = await structuredTab.getAttribute('aria-selected')
 report.dfdCards = await page.locator('#estructurado .diagram-card').count()
 const dictInput = page.locator('#estructurado input[placeholder*="Buscar"]')
+await dictInput.waitFor({ state: 'visible' })
 await dictInput.fill('Reserva')
 await page.waitForTimeout(300)
 report.dictRows = await page.locator('#estructurado table tbody tr').count()
@@ -68,7 +78,7 @@ await page.keyboard.press('Escape')
 await page.waitForTimeout(300)
 report.lightboxClosed = (await page.locator('.lightbox').count()) === 0
 
-await page.getByRole('button', { name: /Modelo orientado a objetos/i }).first().click()
+await page.getByRole('button', { name: /Orientado a objetos/i }).first().click()
 await page.getByRole('menuitem', { name: /Clases/i }).click()
 await page.waitForTimeout(1200)
 report.oopTab = await page
@@ -81,6 +91,12 @@ report.oopLightbox = await page.locator('.lightbox-header p').innerText()
 await page.keyboard.press('Escape')
 await page.waitForTimeout(300)
 await page.screenshot({ path: `${OUT}/04-poo.png` })
+
+await page.getByRole('button', { name: 'Leer Parte III', exact: true }).click()
+await page.waitForTimeout(600)
+report.part3Tables = await page.locator('[role="dialog"] table').count()
+await page.keyboard.press('Escape')
+await page.waitForTimeout(300)
 
 await page.evaluate(() => {
   const el = document.querySelector('.scroll-world')

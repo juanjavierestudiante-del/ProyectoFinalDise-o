@@ -34,16 +34,25 @@ La Paz – Bolivia, 2026
 
 ## Tabla de contenido
 
-- 1. Generalidades y marco teórico — 3
-- 1.1 Introducción — 3
-- 1.2 Antecedentes — 3
-- 1.3 Planteamiento del problema — 4
-- 1.4 Árbol de problemas — 4
-- 1.5 Formulación del problema — 5
-- 1.6 Propósito del estudio — 6
-- 1.7 Método, medios e instrumentos de investigación — 6
-- 1.8 Planificación de actividades — 9
-- Bibliografía — 11
+> La referencia numérica corresponde a la paginación del documento original.
+
+- **1. Generalidades y marco teórico** — 3
+  - 1.1 Introducción — 3
+  - 1.2 Antecedentes — 3
+  - 1.3 Planteamiento del problema — 4
+  - 1.4 Árbol de problemas — 4
+  - 1.5 Formulación del problema — 5
+  - 1.6 Propósito del estudio — 6
+    - 1.6.1 Objetivo general
+    - 1.6.2 Objetivos específicos
+  - 1.7 Método, medios e instrumentos de investigación — 6
+    - 1.7.1 Justificación
+    - 1.7.2 Alcances y limitaciones
+    - 1.7.3 Metodología y procedimiento de investigación
+    - 1.7.4 Técnicas e instrumentos de investigación
+    - 1.7.5 Medios y herramientas
+  - 1.8 Planificación de actividades — 9
+- **Bibliografía** — 11
 
 ## 1. Generalidades y marco teórico
 
@@ -101,19 +110,19 @@ Analizar y diseñar un sistema web de gestión de pedidos y reservas para el res
 
 #### 1.6.2 Objetivos específicos
 
-1.Identificar los procesos actuales de atención, pedidos, cobro y facturación del restaurante y las necesidades de sus usuarios.
+1. Identificar los procesos actuales de atención, pedidos, cobro y facturación del restaurante y las necesidades de sus usuarios.
 
-2.Definir los requerimientos funcionales y no funcionales del sistema, incluyendo el servicio de reservas.
+2. Definir los requerimientos funcionales y no funcionales del sistema, incluyendo el servicio de reservas.
 
-3.Modelar los procesos y los datos mediante diagramas de flujo de datos, diccionario de datos y modelo entidad-relación.
+3. Modelar los procesos y los datos mediante diagramas de flujo de datos, diccionario de datos y modelo entidad-relación.
 
-4.Diseñar el modelo relacional, la estructura modular y las interfaces principales del sistema.
+4. Diseñar el modelo relacional, la estructura modular y las interfaces principales del sistema.
 
-5.Modelar el sistema con UML: casos de uso, diagramas de clases, de secuencia y de estados.
+5. Modelar el sistema con UML: casos de uso, diagramas de clases, de secuencia y de estados.
 
-6.Definir la arquitectura de la página web de reservas y pedidos.
+6. Definir la arquitectura de la página web de reservas y pedidos.
 
-7.Publicar de forma iterativa e incremental el avance del trabajo en un blog o sitio web.
+7. Publicar de forma iterativa e incremental el avance del trabajo en un blog o sitio web.
 
 ### 1.7 Método, medios e instrumentos de investigación
 
@@ -147,7 +156,7 @@ El sistema registra los datos de la factura de cada cobro (número, NIT o CI, ra
 
 La información sobre los procesos del restaurante se obtiene mediante observación, entrevistas y encuestas, por lo que puede ajustarse en las siguientes iteraciones.
 
-#### 1.7.3 Metodología de desarrollo
+#### 1.7.3 Metodología y procedimiento de investigación
 
 La investigación es de tipo aplicado y descriptivo, y sigue el enfoque del ciclo de vida de desarrollo de sistemas (Kendall & Kendall, 2011), aplicado de forma iterativa. Se utiliza el método analítico-sintético: el proceso de atención del restaurante se descompone en sus partes (reserva, pedido, preparación, cobro, administración) para estudiarlas por separado y luego integrarlas en modelos coherentes.
 
@@ -162,15 +171,10 @@ Tabla 1
 Técnicas e instrumentos de recolección de información
 
 | Técnica | Instrumento | Fuente | Propósito |
-
 | --- | --- | --- | --- |
-
 | Observación directa | Guía de observación | Salón y cocina del restaurante | Identificar el flujo real de atención desde la llegada del cliente hasta el cobro. |
-
 | Entrevista | Guion de entrevista | Encargado, meseros y cocinero | Conocer los procesos, problemas y necesidades del personal. |
-
 | Encuesta | Cuestionario breve | Clientes | Medir el interés en consultar el menú y reservar mesa por internet. |
-
 | Revisión documental | Lista de verificación | Menú, comandas, facturas, reportes y registro electrónico de ventas | Identificar los datos que maneja el restaurante. |
 
 Fuente: Elaboración propia.
@@ -188,25 +192,15 @@ Tabla 2
 Cronograma de actividades
 
 | Fase | Actividad | Inicio | Fin |
-
 | --- | --- | --- | --- |
-
 | Fase 1: Inicio | 1. Generalidades y marco teórico (Parte I) | 24/10/2026 | 25/10/2026 |
-
 | Fase 1: Inicio | 2. Levantamiento de información (observación, entrevistas y encuesta) | 24/10/2026 | 26/10/2026 |
-
 | Fase 2: Estructurado | 3. Análisis estructurado: DFD, diccionario de datos y MER | 26/10/2026 | 27/10/2026 |
-
 | Fase 2: Estructurado | 4. Diseño estructurado: modelo relacional, módulos e interfaces | 27/10/2026 | 28/10/2026 |
-
 | Fase 3: Orientado a objetos | 5. Análisis orientado a objetos con UML | 28/10/2026 | 29/10/2026 |
-
 | Fase 3: Orientado a objetos | 6. Diseño orientado a objetos y prototipo de la página | 28/10/2026 | 29/10/2026 |
-
 | Fase 4: Publicación y cierre | 7. Creación y publicación del blog o sitio web | 27/10/2026 | 29/10/2026 |
-
 | Fase 4: Publicación y cierre | 8. Revisión final y preparación del documento impreso | 29/10/2026 | 29/10/2026 |
-
 | Fase 4: Publicación y cierre | 9. Defensa del proyecto | 08/12/2026 | 08/12/2026 |
 
 Fuente: Elaboración propia.

@@ -2,12 +2,67 @@ import { ArrowUpRight, FileText, GitBranch, CalendarRange } from 'lucide-react'
 import { useState } from 'react'
 import parteI from '../../content/parte-i.md?raw'
 import { DOC_URLS } from '../../config'
-import { food } from '../../data/media'
-import { intro, metrics, timeline } from '../../data/project'
+import { brand, food } from '../../data/media'
+import { cover, intro, metrics, timeline } from '../../data/project'
 import { Dialog } from '../ui/Dialog'
 import { DetailModal } from '../ui/DetailModal'
 import { Reveal } from '../ui/Reveal'
 import { SectionHeader } from '../ui/SectionHeader'
+
+const parteIBodyStart = parteI.indexOf('## Tabla de contenido')
+const parteIBody = parteIBodyStart >= 0 ? parteI.slice(parteIBodyStart) : parteI
+
+function ParteICover() {
+  return (
+    <section className="parte-i-cover" aria-label="Portada de la Parte I">
+      <div className="parte-i-cover-top">
+        <img
+          src={brand.umsa}
+          alt="Escudo de la Universidad Mayor de San Andrés"
+          width={44}
+          height={44}
+        />
+        <div className="parte-i-cover-institution">
+          <span className="parte-i-cover-kicker">{cover.university}</span>
+          <span>{cover.faculty}</span>
+          <span>{cover.career}</span>
+        </div>
+      </div>
+      <div className="parte-i-cover-main">
+        <p className="eyebrow">Proyecto académico · {cover.subject}</p>
+        <p className="parte-i-cover-title">{cover.title}</p>
+        <p className="parte-i-cover-subtitle">{cover.subtitle}</p>
+        <p className="parte-i-cover-company">{cover.company}</p>
+      </div>
+      <dl className="parte-i-cover-meta">
+        <div>
+          <dt>Materia</dt>
+          <dd>{cover.subject}</dd>
+        </div>
+        <div>
+          <dt>Docente</dt>
+          <dd>{cover.teacher}</dd>
+        </div>
+        <div>
+          <dt>Gestión</dt>
+          <dd>{cover.year}</dd>
+        </div>
+        <div>
+          <dt>Sede</dt>
+          <dd>{cover.city}</dd>
+        </div>
+      </dl>
+      <div className="parte-i-cover-members">
+        <p className="eyebrow">Integrantes</p>
+        <ul>
+          {cover.members.map((member) => (
+            <li key={member}>{member}</li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  )
+}
 
 export function Introduction() {
   const [detailOpen, setDetailOpen] = useState(false)
@@ -189,8 +244,12 @@ export function Introduction() {
         open={detailOpen}
         onClose={() => setDetailOpen(false)}
         title="Parte I · Generalidades y marco teórico"
+        size="wide"
         subtitle="Texto completo extraído de la documentación del proyecto"
-        markdown={parteI}
+        markdown={parteIBody}
+        before={<ParteICover />}
+        tableMinWidth={560}
+        className="parte-i-doc"
         sourceUrl={DOC_URLS.parteI}
         sourceLabel="Google Docs · Parte I"
       />
@@ -211,11 +270,21 @@ export function Introduction() {
         title="Árbol de problemas"
         subtitle="Fuente: blog del proyecto · Parte I"
       >
-        <img
-          src="/diagrams/parte-i/arbol-problemas.png"
-          alt="Árbol de problemas del restaurante Popular Cocina Boliviana"
-          className="w-full border border-[var(--line)]"
-        />
+        <div
+          className="parte-i-figure-scroll"
+          role="region"
+          aria-label="Árbol de problemas. Desliza dentro de la imagen para recorrerla."
+          tabIndex={0}
+        >
+          <img
+            src="/diagrams/parte-i/arbol-problemas.png"
+            alt="Árbol de problemas del restaurante Popular Cocina Boliviana"
+            className="w-full"
+          />
+        </div>
+        <p className="mt-3 text-[11px] text-[var(--muted)] md:hidden">
+          Desliza dentro de la imagen para recorrer el árbol.
+        </p>
         <p className="mt-4 text-[13px] leading-relaxed text-[var(--muted)]">
           Problema central: gestión manual de pedidos y mesas, sin servicio de
           reservas y sin conexión con el registro de ventas. Efecto final:
@@ -229,11 +298,21 @@ export function Introduction() {
         title="Planificación del proyecto"
         subtitle="Diagrama de Gantt · octubre–diciembre 2026"
       >
-        <img
-          src="/diagrams/parte-i/gantt.png"
-          alt="Diagrama de Gantt del proyecto"
-          className="w-full border border-[var(--line)]"
-        />
+        <div
+          className="parte-i-figure-scroll"
+          role="region"
+          aria-label="Diagrama de Gantt. Desliza dentro de la imagen para recorrerla."
+          tabIndex={0}
+        >
+          <img
+            src="/diagrams/parte-i/gantt.png"
+            alt="Diagrama de Gantt del proyecto"
+            className="w-full"
+          />
+        </div>
+        <p className="mt-3 text-[11px] text-[var(--muted)] md:hidden">
+          Desliza dentro de la imagen para recorrer la planificación.
+        </p>
         <p className="mt-4 text-[13px] leading-relaxed text-[var(--muted)]">
           El trabajo se organiza en cuatro fases entre el 24 y el 29 de octubre
           de 2026. La defensa está prevista para el 8 de diciembre de 2026.

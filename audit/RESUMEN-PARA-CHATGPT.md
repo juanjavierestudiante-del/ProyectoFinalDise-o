@@ -24,7 +24,7 @@ Identidad editorial fuerte y coherente: serif display, papel cálido, terracota/
 
 1. **P1 · Tablas Markdown sin renderizar** (Alta): `scripts/extract_assets.py` inserta líneas en blanco entre filas; GFM no reconoce las tablas. Se ven pipes en Parte I y III. Archivos: `src/content/parte-i.md`, `parte-iii.md`, `DetailModal.tsx`.
 2. **P2 · Overflow del DFD 0 a 390 px** (Alta): documento 407 vs viewport 390; `DFD0Diagram.tsx`, `.diagram-feature`. Etiquetas Mesero/Cocinero/Cajero cortadas.
-3. **P3 · Contraste insuficiente en diagramas destacados** (Alta): axe serious en badge/caption; ratios 1.70:1 y 2.44:1. Archivos: `Structured.tsx`, `OOP.tsx`, `.diagram-body p`.
+3. **P3 · Contraste insuficiente en paneles OOP** (Alta): axe serious en badge/caption; ratios 1.70:1 y 2.44:1. Archivos: `OOP.tsx`, `.diagram-body p`.
 4. **P4 · Tabs OOP en 3 filas a 390 px** (Media): 140 px de alto; grupo 3.5 dividido. `Tabs.tsx`, `.tab`.
 5. **P5 · Tabs estructuradas apiladas a 390 px** (Media): una por fila; se pierde la metáfora de pestañas. `Structured.tsx`.
 6. **P6 · Diagramas inline ilegibles a 390 px** (Media): secuencia/actividades/clases como miniaturas; el zoom está debajo del pliegue.
@@ -71,7 +71,7 @@ La correspondencia es correcta. «Modelo de comportamiento y datos» es una etiq
 - **responsive:** sin overflow en 1440, 1360, 1280, 1240, 1024, 768, 560, 390.
 - **overflow.mjs:** 390 = 390; no activa la pestaña estructurada.
 - **a11y.mjs:** 0 violaciones en home/structured/oop/lightbox; cobertura incompleta.
-- **axe complementario:** home 0; OOP con feature visible 1 serious/2 nodos; Casos 2, Clases 3, Secuencia 2; Modelo ambiental 2.
+- **axe complementario:** home 0; OOP con feature visible 1 serious/2 nodos; Casos 2, Clases 3, Secuencia 2; Modelo ambiental 0 al asentar el reveal.
 
 ## 7. Rutas de capturas clave
 

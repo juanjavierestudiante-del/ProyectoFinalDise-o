@@ -50,7 +50,7 @@ El único problema que afecta la lectura académica es el renderizado de tablas 
 |---|---|---|---|---|
 | P1 | Tablas Markdown sin renderizar | Alta | 1440, 1024, 768, 390 | `src/content/parte-i.md`, `src/content/parte-iii.md`, `scripts/extract_assets.py`, `src/components/ui/DetailModal.tsx` |
 | P2 | Desbordamiento horizontal del DFD Nivel 0 a 390 px | Alta | 390 | `src/components/diagrams/DFD0Diagram.tsx`, `src/components/sections/Structured.tsx`, `src/styles/index.css (.diagram-feature, .diagram-stage)` |
-| P3 | Contraste insuficiente en badges y captions de diagramas destacados | Alta | 1440, 1024, 768, 390 | `src/components/sections/Structured.tsx`, `src/components/sections/OOP.tsx`, `src/styles/index.css (.diagram-body p, .badge-gold, .section-dark .diagram-body p)` |
+| P3 | Contraste insuficiente en badges y captions de los paneles OOP | Alta | 1440, 1024, 768, 390 | `src/components/sections/OOP.tsx`, `src/styles/index.css (.diagram-body p, .badge-gold, .section-dark .diagram-body p)` |
 | P4 | Barra de pestañas OOP en tres filas a 390 px | Media | 390 | `src/components/ui/Tabs.tsx`, `src/styles/index.css (.tab)`, `src/data/diagrams.ts` |
 | P5 | Pestañas estructuradas apiladas a 390 px | Media | 390 | `src/components/sections/Structured.tsx`, `src/data/diagrams.ts` |
 | P6 | Diagramas inline ilegibles a 390 px | Media | 390 | `src/components/sections/OOP.tsx`, `src/components/sections/Structured.tsx`, `public/diagrams/poo/*.png`, `public/diagrams/estructurado/*.png` |
@@ -61,7 +61,7 @@ El único problema que afecta la lectura académica es el renderizado de tablas 
 
 **P1 — Tablas Markdown.** `scripts/extract_assets.py` (`docx_text`) une las filas con `\n\n`; GFM exige el separador inmediatamente después de la cabecera. Evidencia: `audit/screenshots/20261208-030445/1440-parte-iii-tables.jpg` y `390-parte-i-tables.jpg`.
 
-**P3 — Contraste.** Axe detecta `color-contrast` serious en `.diagram-body > .badge-gold.badge` y `.mt-3`. Ratios: badge 1.70:1; caption OOP 2.44:1; caption estructurado 4.30:1; párrafo extra de Clases 2.44:1. El test `scripts/a11y.mjs` pasa porque no desplaza el feature al viewport.
+**P3 — Contraste.** Axe detecta `color-contrast` serious en `.diagram-body > .badge-gold.badge` y `.mt-3` de los paneles OOP. Ratios: badge 1.70:1; caption OOP 2.44:1; párrafo extra de Clases 2.44:1. El test `scripts/a11y.mjs` anterior pasaba porque no desplazaba el feature al viewport. La sección estructurada pasa al asentar el reveal (badge 5.63:1, caption 5.05:1).
 
 **P7–P10 — Presentación.** P7: el `PanelHead` (24–30 px) queda por debajo del título del diagrama (30–48 px) y las modales repiten el título como H2. P8: el modal de clase mide 1020 px con 828 px de contenido. P9: la navbar de escritorio concentra seis etiquetas largas y el dropdown OOP mide 268×480 px. P10: la portada de Parte I usa H3 en mayúsculas para todos los datos, sin jerarquía de portada.
 

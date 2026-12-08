@@ -1,0 +1,35 @@
+{
+  "tabArrow": {
+    "id": "oop-tab-clases",
+    "text": "3.4Clases",
+    "outline": "solid",
+    "outlineWidth": "2px"
+  },
+  "dropdownOpen": 1,
+  "dropdownClosed": true,
+  "modalFocus": {
+    "label": "Cerrar",
+    "tag": "BUTTON"
+  },
+  "modalClosed": true,
+  "lightboxFocus": {
+    "label": "Cerrar visor",
+    "tag": "BUTTON"
+  },
+  "lightboxClosed": true,
+  "mobileTabScroll": {
+    "scrollLeft": 381,
+    "activeText": "3.6Arquitectura",
+    "activeVisible": true
+  },
+  "mobileMenuOpen": true,
+  "mobileInert": {
+    "main": true,
+    "footer": true
+  },
+  "mobileMenuClosed": true,
+  "mobileInertAfter": {
+    "main": false,
+    "footer": false
+  }
+}

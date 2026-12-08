@@ -82,7 +82,7 @@ export const structuredDiagrams: Diagram[] = [
     src: '/diagrams/estructurado/contexto.png',
     alt: 'Diagrama de contexto del sistema con los actores Cliente, Mesero, Cocinero, Cajero y Encargado.',
     caption:
-      'El sistema se relaciona con Cliente, Mesero, Cocinero, Cajero y Encargado. El cliente solicita reservas; el salón y la cocina intercambian comandas y estados; la caja registra pagos y emite comprobantes.',
+      'El sistema se relaciona con Cliente, Mesero, Cocinero, Cajero y Encargado. El cliente solicita reservas; el salón y la cocina intercambian comandas y estados; la caja registra pagos y emite comprobantes. En el modelo OO, Cajero y Encargado se consolidan en el actor Jefe de turno.',
     figure: 'Contexto',
     source: SOURCE_STRUCTURED,
     animated: 'contexto',
@@ -395,6 +395,17 @@ export const allDiagrams: Diagram[] = [...structuredDiagrams, ...oopDiagrams]
 /** Light WebP thumbnail for cards; the full PNG is loaded only in the lightbox. */
 export const diagramThumb = (diagram: Diagram): string =>
   `/diagrams/${diagram.group === 'estructurado' ? 'estructurado' : 'poo'}/thumbs/${diagram.id}.webp`
+
+/** Mobile viewport width that keeps each diagram's labels legible. */
+export const diagramMobileWidth = (diagram: Diagram): number => {
+  if (diagram.group === 'estructurado') return 720
+  if (diagram.subgroup === 'clases') return 920
+  if (diagram.subgroup === 'secuencia') return 900
+  if (diagram.subgroup === 'actividades') return 900
+  if (diagram.subgroup === 'estados') return 720
+  if (diagram.subgroup === 'arquitectura') return 760
+  return 720
+}
 
 export const structuredByTab = (tab: StructuredTab) =>
   structuredDiagrams.filter((d) => d.subgroup === tab)

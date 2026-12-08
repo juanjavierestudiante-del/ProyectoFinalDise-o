@@ -1,3 +1,7 @@
+/**
+ * 10 entidades principales de la síntesis.
+ * El modelo oficial declara 17 tablas; las 7 restantes no están documentadas en el blog.
+ */
 export const dataDictionary = [
   {
     entity: 'Cliente',
@@ -71,7 +75,7 @@ export const events = [
     response: 'Calcular total, registrar pago, emitir comprobante y liberar mesa.',
   },
   {
-    trigger: 'El encargado administra menú y personal',
+    trigger: 'El jefe de turno administra menú y personal',
     response: 'Actualizar platos, precios, mesas, empleados, turnos y reportes.',
   },
 ] as const

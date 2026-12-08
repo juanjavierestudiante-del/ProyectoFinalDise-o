@@ -1,5 +1,6 @@
 import { Maximize2, ScanEye } from 'lucide-react'
-import { diagramThumb, type Diagram } from '../../data/diagrams'
+import { diagramMobileWidth, diagramThumb, type Diagram } from '../../data/diagrams'
+import { DiagramViewport } from './DiagramViewport'
 
 type DiagramCardProps = {
   diagram: Diagram
@@ -16,9 +17,14 @@ export function DiagramCard({
 }: DiagramCardProps) {
   return (
     <article className={`diagram-card ${className}`}>
-      <div className={`diagram-stage ${diagram.id === 'clases' ? 'is-tall' : ''}`}>
+      <DiagramViewport
+        label={diagram.title}
+        minWidth={diagramMobileWidth(diagram)}
+        tall={diagram.id === 'clases'}
+        onOpen={() => onOpen(diagram)}
+      >
         <img src={diagramThumb(diagram)} alt={diagram.alt} loading="lazy" decoding="async" />
-      </div>
+      </DiagramViewport>
       <div className="diagram-body">
         <div className="diagram-card-head flex items-start justify-between gap-4">
           <h3>{diagram.title}</h3>

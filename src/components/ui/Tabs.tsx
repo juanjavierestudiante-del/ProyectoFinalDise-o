@@ -1,5 +1,5 @@
 import { motion } from 'motion/react'
-import { useRef, type KeyboardEvent } from 'react'
+import { useEffect, useRef, type KeyboardEvent } from 'react'
 
 export type TabItem = {
   id: string
@@ -18,6 +18,14 @@ type TabsProps = {
 
 export function Tabs({ items, value, onChange, label, groupId }: TabsProps) {
   const refs = useRef<Record<string, HTMLButtonElement | null>>({})
+
+  useEffect(() => {
+    const active = refs.current[value]
+    const container = active?.parentElement
+    if (!active || !container) return
+    const left = active.offsetLeft - container.clientWidth / 2 + active.clientWidth / 2
+    container.scrollTo({ left, behavior: 'auto' })
+  }, [value])
 
   const onKeyDown = (event: KeyboardEvent<HTMLDivElement>) => {
     const index = items.findIndex((item) => item.id === value)
@@ -42,7 +50,8 @@ export function Tabs({ items, value, onChange, label, groupId }: TabsProps) {
   }
 
   return (
-    <div className="tabs" role="tablist" aria-label={label} onKeyDown={onKeyDown}>
+    <div className="tabs-block">
+      <div className="tabs" role="tablist" aria-label={label} onKeyDown={onKeyDown}>
       {items.map((item) => {
         const selected = item.id === value
         return (
@@ -78,6 +87,8 @@ export function Tabs({ items, value, onChange, label, groupId }: TabsProps) {
           </button>
         )
       })}
+      </div>
+      <p className="tabs-hint" aria-hidden="true">Desliza para ver más apartados</p>
     </div>
   )
 }

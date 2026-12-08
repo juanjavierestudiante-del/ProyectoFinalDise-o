@@ -4,6 +4,7 @@ import parteII from '../../content/parte-ii.md?raw'
 import { DOC_URLS } from '../../config'
 import {
   allDiagrams,
+  diagramMobileWidth,
   structuredByTab,
   structuredDiagramTabs,
   type Diagram,
@@ -15,6 +16,7 @@ import { ContextDiagram } from '../diagrams/ContextDiagram'
 import { DFD0Diagram } from '../diagrams/DFD0Diagram'
 import { ERDiagram } from '../diagrams/ERDiagram'
 import { DiagramCard } from '../ui/DiagramCard'
+import { DiagramViewport } from '../ui/DiagramViewport'
 import { DiagramLightbox } from '../ui/DiagramLightbox'
 import { DetailModal } from '../ui/DetailModal'
 import { Reveal } from '../ui/Reveal'
@@ -76,9 +78,13 @@ function AmbientalPanel({ onOpen, onDetail }: PanelProps) {
       </div>
 
       <Reveal className="diagram-feature">
-        <div className="diagram-stage">
+        <DiagramViewport
+          label={context.title}
+          minWidth={diagramMobileWidth(context)}
+          onOpen={() => onOpen(context)}
+        >
           <ContextDiagram />
-        </div>
+        </DiagramViewport>
         <div className="diagram-body">
           <div>
             <span className="badge badge-gold">Original + recreación animada</span>
@@ -118,9 +124,13 @@ function ComportamientoPanel({ onOpen, onDetail }: PanelProps) {
     <div className="grid gap-6">
       {dfd0 ? (
         <Reveal className="diagram-feature">
-          <div className="diagram-stage">
+          <DiagramViewport
+            label="DFD Nivel 0"
+            minWidth={680}
+            onOpen={() => onOpen(dfd0)}
+          >
             <DFD0Diagram />
-          </div>
+          </DiagramViewport>
           <div className="diagram-body">
             <div>
               <span className="badge badge-gold">Original + recreación animada</span>
@@ -181,8 +191,9 @@ function ComportamientoPanel({ onOpen, onDetail }: PanelProps) {
               <h3>Modelo entidad-relación reconstruido</h3>
               <p>
                 El blog menciona 17 tablas y publica el diagrama de clases, pero no
-                el DER. Esta síntesis ordena las entidades principales y sus
-                relaciones 1—N para sostener el modelo relacional.
+                el DER. Esta síntesis expone 10 entidades principales y sus
+                relaciones 1—N para sostener el modelo relacional; las 7 tablas
+                restantes no están documentadas en el blog.
               </p>
             </div>
           </Reveal>
@@ -231,7 +242,8 @@ function ComportamientoPanel({ onOpen, onDetail }: PanelProps) {
             </div>
             <p className="mt-3 text-[10.5px] leading-relaxed text-[var(--muted)]">
               Reconstruido a partir del diagrama de clases, los requisitos y la
-              mención de 17 tablas. No se presenta como el DER oficial.
+              mención de 17 tablas. Expone 10 entidades principales y no se
+              presenta como el DER oficial.
             </p>
           </Reveal>
         </div>
@@ -317,6 +329,7 @@ export function Structured() {
         open={docOpen}
         onClose={() => setDocOpen(false)}
         title="Parte II · Análisis y diseño estructurado"
+        size="wide"
         subtitle="Texto completo y referencia a los diagramas"
         markdown={parteII}
         sourceUrl={DOC_URLS.parteII}

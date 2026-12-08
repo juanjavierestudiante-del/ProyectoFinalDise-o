@@ -1,0 +1,22 @@
+[
+  {
+    "label": "home",
+    "violations": []
+  },
+  {
+    "label": "parte-i-modal",
+    "violations": []
+  },
+  {
+    "label": "oop-secuencia",
+    "violations": []
+  },
+  {
+    "label": "oop-class-modal",
+    "violations": []
+  },
+  {
+    "label": "lightbox",
+    "violations": []
+  }
+]

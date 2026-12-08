@@ -133,7 +133,7 @@ footer{padding:30px 0 60px;color:var(--muted);font-size:12px}
 <main>
   <section class="hero">
     <div class="wrap">
-      <p class="kicker">Informe autocontenido · 2026-12-07 23:47</p>
+      <p class="kicker">Informe autocontenido · 2026-12-08 00:53</p>
       <h1>Auditoría visual integral de la presentación</h1>
       <p class="lede">Recorrido real con Playwright por la portada, las tres partes, las seis pestañas UML, los diagramas, el diccionario, la navegación y el footer en 1440, 1024, 768 y 390 px. Todas las imágenes están incrustadas en Base64.</p>
       <div class="metrics"><div class="metric"><strong>92</strong><span>Capturas</span></div><div class="metric"><strong>1440 · 1024 · 768 · 390</strong><span>Resoluciones</span></div><div class="metric"><strong>24 (12 + 12)</strong><span>Diagramas</span></div><div class="metric"><strong>6</strong><span>Secciones</span></div><div class="metric"><strong>6</strong><span>Pestañas UML</span></div><div class="metric"><strong>0</strong><span>Errores de consola</span></div></div>
@@ -1820,13 +1820,13 @@ footer{padding:30px 0 60px;color:var(--muted);font-size:12px}
     <section id="accesibilidad">
       <div class="wrap">
         <h2>Resultados de accesibilidad</h2>
-        <p>El script existente pasa en sus cuatro estados, pero no cubre el feature visible. El escaneo complementario con axe y scroll al diagrama detecta contraste insuficiente.</p>
+        <p>El script existente pasa en sus cuatro estados, pero no cubre el feature visible. El escaneo complementario con axe y scroll al diagrama detecta contraste insuficiente en los paneles OOP; el modelo ambiental estructurado pasa al asentar el reveal.</p>
         <h3>Script existente</h3>
         <table class=""><thead><tr><th>Estado</th><th>Resultado</th></tr></thead><tbody><tr><td>home</td><td>0 violaciones</td></tr><tr><td>structured</td><td>0 violaciones</td></tr><tr><td>oop</td><td>0 violaciones</td></tr><tr><td>lightbox</td><td>0 violaciones</td></tr></tbody></table>
         <h3>Escaneo del documento por resolución</h3>
         <table class=""><thead><tr><th>Resolución</th><th>Home</th><th>OOP (feature visible)</th></tr></thead><tbody><tr><td>1440 px</td><td>0</td><td>1</td></tr><tr><td>1024 px</td><td>0</td><td>1</td></tr><tr><td>768 px</td><td>0</td><td>1</td></tr><tr><td>390 px</td><td>0</td><td>1</td></tr></tbody></table>
         <h3>Escaneo con el diagrama destacado en viewport</h3>
-        <table class=""><thead><tr><th>Panel</th><th>Violaciones</th><th>Nodos</th><th>Regla</th></tr></thead><tbody><tr><td>Casos de uso</td><td>1</td><td>2</td><td>color-contrast</td></tr><tr><td>Clases</td><td>1</td><td>3</td><td>color-contrast</td></tr><tr><td>Secuencia</td><td>1</td><td>2</td><td>color-contrast</td></tr><tr><td>Modelo ambiental (contexto)</td><td>1</td><td>2</td><td>color-contrast</td></tr></tbody></table>
+        <table class=""><thead><tr><th>Panel</th><th>Violaciones</th><th>Nodos</th><th>Regla</th></tr></thead><tbody><tr><td>Casos de uso</td><td>1</td><td>2</td><td>color-contrast</td></tr><tr><td>Clases</td><td>1</td><td>3</td><td>color-contrast</td></tr><tr><td>Secuencia</td><td>1</td><td>2</td><td>color-contrast</td></tr><tr><td>Modelo ambiental (contexto)</td><td>0</td><td>0</td><td>—</td></tr></tbody></table>
         <div class="callout">
           <strong>Ratios medidos:</strong> badge gold sobre paper 1.70:1; caption OOP 2.44:1; caption estructurado 4.30:1; párrafo extra de Clases 2.44:1. El umbral AA para texto normal es 4.5:1. El problema es real y persistente, no una animación.
         </div>
@@ -1880,14 +1880,14 @@ footer{padding:30px 0 60px;color:var(--muted);font-size:12px}
     <article class="problem high" id="p3">
       <div class="problem-head">
         <span class="pid">P3</span>
-        <h3>Contraste insuficiente en badges y captions de diagramas destacados</h3>
+        <h3>Contraste insuficiente en badges y captions de los paneles OOP</h3>
         <span class="badge">Alta</span>
       </div>
       <p class="meta">Resoluciones: 1440, 1024, 768, 390</p>
-      <p>Axe detecta color-contrast serious en .diagram-body &gt; .badge-gold.badge y en el caption .mt-3. Ratios medidos: badge 1.70:1; caption OOP 2.44:1; caption estructurado 4.30:1; párrafo extra de Clases 2.44:1. El fondo de .diagram-feature es --paper y los textos usan colores pensados para fondo oscuro.</p>
-      <p class="meta">Componentes: <code>src/components/sections/Structured.tsx</code><code>src/components/sections/OOP.tsx</code><code>src/styles/index.css (.diagram-body p, .badge-gold, .section-dark .diagram-body p)</code></p>
+      <p>Axe detecta color-contrast serious en .diagram-body &gt; .badge-gold.badge y en el caption .mt-3 de los paneles OOP con diagrama destacado. Ratios medidos: badge 1.70:1; caption OOP 2.44:1; párrafo extra de Clases 2.44:1. El fondo de .diagram-feature es --paper y los textos usan colores pensados para fondo oscuro. La sección estructurada pasa cuando la animación de reveal termina (badge 5.63:1, caption 5.05:1).</p>
+      <p class="meta">Componentes: <code>src/components/sections/OOP.tsx</code><code>src/styles/index.css (.diagram-body p, .badge-gold, .section-dark .diagram-body p)</code></p>
       <p class="meta">Evidencia: <a class="evidence" href="#cap-1440-structured-ambiental">1440-structured-ambiental</a><a class="evidence" href="#cap-1440-structured-comportamiento">1440-structured-comportamiento</a><a class="evidence" href="#cap-1440-oop-casos">1440-oop-casos</a><a class="evidence" href="#cap-1440-oop-clases">1440-oop-clases</a><a class="evidence" href="#cap-1440-oop-secuencia">1440-oop-secuencia</a><a class="evidence" href="#cap-390-oop-casos">390-oop-casos</a></p>
-      <p class="fix"><strong>Mejora:</strong> Usar --ink o --muted con contraste ≥ 4.5 sobre paper, oscurecer el badge y añadir un escaneo axe que desplace el diagrama destacado al viewport antes de ejecutar.</p>
+      <p class="fix"><strong>Mejora:</strong> Usar --muted y --gold-ink sobre paper en .section-dark .diagram-feature, y añadir un escaneo axe que espere el reveal y desplace el diagrama al viewport.</p>
     </article>
     
     <article class="problem mid" id="p4">

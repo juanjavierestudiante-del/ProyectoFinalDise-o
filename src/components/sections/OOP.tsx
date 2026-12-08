@@ -5,6 +5,7 @@ import { DOC_URLS } from '../../config'
 import { classCards, stateFlows, type ClassCard } from '../../data/classes'
 import {
   allDiagrams,
+  diagramMobileWidth,
   diagramThumb,
   oopByTab,
   oopDiagramTabs,
@@ -16,6 +17,7 @@ import { useNavigation } from '../../context/NavigationContext'
 import { ClassDiagram } from '../diagrams/ClassDiagram'
 import { SequenceDiagram } from '../diagrams/SequenceDiagram'
 import { DiagramCard } from '../ui/DiagramCard'
+import { DiagramViewport } from '../ui/DiagramViewport'
 import { DiagramLightbox } from '../ui/DiagramLightbox'
 import { DetailModal } from '../ui/DetailModal'
 import { Reveal } from '../ui/Reveal'
@@ -41,7 +43,7 @@ function PanelHead({ number, title, hint, parent }: PanelHeadProps) {
       <p className="font-mono text-[8px] uppercase tracking-[0.14em] text-[var(--muted-light)]">
         {parent ?? `Sección ${number}`}
       </p>
-      <h3 className="mt-2 font-display text-[clamp(1.5rem,2.2vw,1.9rem)] leading-tight text-[var(--paper)]">
+      <h3 className="mt-2 font-display text-[clamp(1.7rem,2.6vw,2.35rem)] leading-tight text-[var(--paper)]">
         <span className="mr-2 font-mono text-[11px] tracking-[0.08em] text-[var(--gold-2)]">
           {number}
         </span>
@@ -63,9 +65,13 @@ function CasosUsoPanel({ onOpen, onDetail }: PanelProps) {
         hint="Actores y funcionalidades del sistema"
       />
       <Reveal className="diagram-feature">
-        <div className="diagram-stage">
+        <DiagramViewport
+          label={diagram.title}
+          minWidth={diagramMobileWidth(diagram)}
+          onOpen={() => onOpen(diagram)}
+        >
           <img src={diagramThumb(diagram)} alt={diagram.alt} loading="lazy" decoding="async" />
-        </div>
+        </DiagramViewport>
         <div className="diagram-body">
           <span className="badge badge-gold">Original del blog · Parte III</span>
           <h3 className="mt-4">Diagrama de casos de uso</h3>
@@ -108,9 +114,13 @@ function ClasesPanel({ onOpen, onDetail, onClass }: PanelProps) {
         hint="Atributos, métodos y relaciones"
       />
       <Reveal className="diagram-feature">
-        <div className="diagram-stage">
+        <DiagramViewport
+          label="Diagrama de clases"
+          minWidth={920}
+          onOpen={() => onOpen(diagram)}
+        >
           <ClassDiagram />
-        </div>
+        </DiagramViewport>
         <div className="diagram-body">
           <span className="badge badge-gold">Original + síntesis visual</span>
           <h3 className="mt-4">Diagrama de clases</h3>
@@ -182,9 +192,13 @@ function SecuenciaPanel({ onOpen, onDetail }: PanelProps) {
         hint="Interacción entre objetos: reserva, pedido y cobro"
       />
       <Reveal className="diagram-feature">
-        <div className="diagram-stage">
+        <DiagramViewport
+          label="Diagrama de secuencia"
+          minWidth={900}
+          onOpen={() => onOpen(featured)}
+        >
           <SequenceDiagram />
-        </div>
+        </DiagramViewport>
         <div className="diagram-body">
           <span className="badge badge-gold">Original + recreación animada</span>
           <h3 className="mt-4">Diagrama de secuencia · Reservar mesa (CU-03)</h3>
@@ -315,7 +329,7 @@ function ArquitecturaPanel({ onOpen, onDetail }: PanelProps) {
         {[
           ['Presentación', 'Portal del cliente y paneles por rol.'],
           ['Lógica de negocio', 'Reservas, pedidos, cocina, pagos, menú y reportes.'],
-          ['Datos', 'PostgreSQL con 17 tablas y claves foráneas.'],
+          ['Datos', 'PostgreSQL con 17 tablas oficiales y claves foráneas.'],
         ].map(([title, copy], index) => (
           <Reveal key={title} className="card" delay={index * 40}>
             <span className="card-number">Capa 0{index + 1}</span>
@@ -438,6 +452,7 @@ export function OOP() {
         open={docOpen}
         onClose={() => setDocOpen(false)}
         title="Parte III · Análisis y diseño orientado a objetos"
+        size="wide"
         subtitle="Texto completo del documento"
         markdown={parteIII}
         sourceUrl={DOC_URLS.parteIII}

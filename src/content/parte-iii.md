@@ -12,31 +12,32 @@ Control de estados: Permite gestionar el ciclo de vida de objetos críticos como
 
 Reutilización y especialización: Se aplica herencia para evitar duplicidad de datos (ej. Persona → Empleado → Mesero/Cocinero; y Pago → PagoEfectivo/PagoElectrónico).
 
-Continuidad con la Base de Datos: El modelo Entidad-Relación (17 tablas) se transforma casi de forma directa en clases, garantizando coherencia entre el análisis, el diseño y la implementación del sistema web final.
+Continuidad con la Base de Datos: El modelo Entidad-Relación oficial (17 tablas) se transforma casi de forma directa en clases, garantizando coherencia entre el análisis, el diseño y la implementación del sistema web final.
 
-Metodología de Trabajo (Tres Niveles UML):El desarrollo se estructura en tres niveles progresivos que se detallan en las secciones siguientes:
+El modelo relacional oficial comprende 17 tablas. La síntesis publicada en la presentación expone 10 entidades principales; las 7 tablas restantes no están documentadas en el blog y no se reconstruyen en este documento.
 
-Nivel 1 – Casos de Uso: Identificación de actores y funcionalidades del sistema web.
+Metodología de trabajo (tres niveles de modelado y una arquitectura transversal): El desarrollo se estructura en tres niveles progresivos y una vista transversal de arquitectura:
 
-Nivel 2 – Estructura Estática: Definición del Diagrama de Clases (atributos, métodos, herencia, composición y asociaciones).
+Nivel 1 – Requisitos y casos de uso: Identificación de actores, requisitos funcionales y no funcionales, y casos de uso. Los casos de uso representan una parte de los requisitos funcionales, no su totalidad.
 
-Nivel 3 – Comportamiento Dinámico: Modelado de la interacción y estados mediante Diagramas de Secuencia, Actividades y Estados, que servirán como plano de construcción para el sistema web funcional.
+Nivel 2 – Estructura estática: Definición del Diagrama de Clases (atributos, métodos, herencia, composición y asociaciones).
+
+Nivel 3 – Comportamiento dinámico: Modelado de la interacción y los estados mediante Diagramas de Secuencia, Actividades y Estados.
+
+Arquitectura del sistema: Vista transversal de diseño que organiza e instala el sistema mediante Diagramas de Componentes y de Despliegue. Complementa los tres niveles; no constituye un cuarto nivel.
 
 Tabla 3.1
 
-Niveles del modelado orientado a objetos y diagramas utilizados
+Niveles del modelado orientado a objetos y vista transversal de arquitectura
 
 | Nivel | Pregunta que responde | Diagramas UML |
-
 | --- | --- | --- |
+| Nivel 1 · Requisitos y casos de uso | ¿Qué debe hacer el sistema y para quién? | Requisitos funcionales y no funcionales; diagrama de casos de uso; especificación de casos de uso |
+| Nivel 2 · Estructura estática | ¿Qué conceptos y reglas existen en el negocio? | Diagrama de clases; diccionario de clases; correspondencia con el modelo entidad-relación |
+| Nivel 3 · Comportamiento dinámico | ¿Cómo colaboran los objetos y cómo cambian de estado? | Diagramas de secuencia, de estados y de actividades |
+| Arquitectura del sistema · vista transversal | ¿Cómo se organiza y se instala el sistema? | Diagramas de componentes y de despliegue |
 
-| Requisitos | ¿Qué debe hacer el sistema y para quién? | Requisitos funcionales y no funcionales; diagrama de casos de uso; especificación de casos de uso |
-
-| Análisis | ¿Qué conceptos y reglas existen en el negocio? | Diagrama de clases; diccionario de clases; correspondencia con el modelo entidad-relación |
-
-| Comportamiento | ¿Cómo colaboran los objetos y cómo cambian de estado? | Diagramas de secuencia, de estados y de actividades |
-
-| Diseño de arquitectura | ¿Cómo se organiza y se instala el sistema? | Diagramas de componentes y de despliegue |
+La arquitectura del sistema no es un cuarto nivel: es una vista transversal de diseño que complementa el análisis y el diseño del sistema en los tres niveles. Los diagramas de componentes y de despliegue se desarrollan en la sección 3.6.
 
 ### 3.2 Actores y requisitos del sistema
 
@@ -49,16 +50,13 @@ Tabla 3.2
 Actores del sistema
 
 | Actor | Descripción | Objetivo principal en el sistema |
-
 | --- | --- | --- |
-
 | Cliente | Persona que consume en el restaurante o desea reservar una mesa. Está registrado con su CI y fecha de registro. | Reservar una mesa con anticipación y consultar el menú. |
-
 | Mesero | Empleado de salón asignado a una sección. Toma el pedido del cliente. | Registrar pedidos sin errores y conocer el estado de las mesas. |
-
 | Cocinero | Empleado de cocina con una especialidad. Prepara los platos pedidos. | Recibir las comandas y avisar cuándo un plato está listo. |
-
 | Jefe de turno | Empleado que supervisa la operación de un turno y cobra. | Cobrar, emitir el comprobante y controlar turnos, menú, mesas y reportes. |
+
+**Correspondencia de roles.** La Parte I denomina «encargado» al rol que supervisa y cobra. La Parte II modela sus responsabilidades como dos entidades externas, «Cajero» y «Encargado». En este modelo orientado a objetos se consolidan en el actor «Jefe de turno». En la implementación, sus funciones se reparten entre los roles de acceso «Admin» y «Cajero».
 
 #### 3.2.2 Requisitos funcionales
 
@@ -67,35 +65,20 @@ Tabla 3.3
 Requisitos funcionales
 
 | Código | Requisito | Problema que atiende |
-
 | --- | --- | --- |
-
 | RF-01 | Registrar y actualizar los datos de los clientes (CI, nombre, teléfono, correo). | Falta de datos de clientes |
-
 | RF-02 | Consultar el menú por categorías, con precio y disponibilidad del plato. | Errores en los pedidos |
-
 | RF-03 | Reservar una mesa indicando fecha, hora y cantidad de personas, verificando disponibilidad y capacidad. | Ausencia de reservas |
-
 | RF-04 | Cancelar una reserva y consultar su estado. | Ausencia de reservas |
-
 | RF-05 | Registrar la llegada del cliente con reserva y ocupar la mesa asignada. | Desconocimiento de mesas ocupadas |
-
 | RF-06 | Registrar el pedido de una mesa con uno o varios platos y cantidades. | Errores y demoras en pedidos |
-
 | RF-07 | Mostrar a la cocina las comandas pendientes y registrar el estado de cada plato (en preparación, listo) con su hora de inicio y fin. | Demoras salón-cocina; falta de tiempos de atención |
-
 | RF-08 | Marcar un plato como no disponible para que no pueda pedirse. | Errores en los pedidos |
-
 | RF-09 | Registrar el cobro en efectivo (con cálculo de cambio) o electrónico (tipo, n.º de transacción, entidad, últimos 4 dígitos). | Cobro manual sin conexión con ventas |
-
 | RF-10 | Emitir el comprobante de pago y enviar la venta al registro electrónico de ventas existente. | Reproceso al pasar datos a ventas |
-
 | RF-11 | Gestionar turnos, la asignación de empleados a turnos y el jefe responsable. | Falta de organización del personal |
-
 | RF-12 | Gestionar platos, categorías y mesas (altas, bajas y cambios). | Información desactualizada |
-
 | RF-13 | Generar reportes de reservas, ocupación de mesas, tiempos de atención y ventas. | Falta de datos para decidir |
-
 | RF-14 | Autenticar usuarios y restringir las funciones según su rol. | Seguridad de la información |
 
 #### 3.2.3 Requisitos no funcionales
@@ -105,21 +88,13 @@ Tabla 3.4
 Requisitos no funcionales
 
 | Categoría | Requisito |
-
 | --- | --- |
-
 | Usabilidad | Interfaz simple, utilizable desde tabletas y computadoras por personal sin formación técnica; el portal del cliente debe poder usarse desde un celular. |
-
 | Rendimiento | Las consultas habituales (estado de mesas, comandas) deben responder en menos de 3 segundos con la carga normal del salón. |
-
 | Seguridad | Acceso mediante usuario y contraseña con permisos por rol. En pagos electrónicos solo se almacenan los últimos 4 dígitos del instrumento, nunca el número completo. |
-
 | Disponibilidad | El sistema debe estar disponible durante todo el horario de atención del restaurante. |
-
 | Integridad | Los datos se guardan en una base de datos relacional con claves foráneas, de modo que no existan pedidos sin mesa ni pagos sin pedido. |
-
 | Mantenibilidad | Arquitectura por capas y módulos independientes para poder modificar una parte (por ejemplo, el módulo de pagos) sin afectar a las demás. |
-
 | Compatibilidad | Funcionamiento en los navegadores web actuales sin instalar programas adicionales. |
 
 ### 3.3 Modelo de casos de uso
@@ -197,14 +172,10 @@ Tabla 3.11
 Capas de la arquitectura
 
 | Capa | Contenido | Justificación |
-
 | --- | --- | --- |
-
 | Presentación | Portal del cliente y paneles del mesero, de la cocina y del jefe de turno, ejecutados en el navegador. | Cada rol ve solo las pantallas que necesita (RF-14) y no requiere instalar programas. |
-
 | Lógica de negocio | Módulos de reservas, pedidos, cocina, pagos, menú, turnos y reportes, más el control de acceso. Aquí viven los controladores y las clases de dominio. | Concentra las reglas del restaurante en un solo lugar y permite cambiar un módulo sin afectar a los demás. |
-
-| Datos | Base de datos relacional con las 17 tablas del modelo entidad-relación. | Garantiza la integridad con claves foráneas y centraliza la información. |
+| Datos | Base de datos relacional con las 17 tablas oficiales del modelo entidad-relación. | Garantiza la integridad con claves foráneas y centraliza la información. |
 
 #### 3.6.1 Diagrama de componentes
 

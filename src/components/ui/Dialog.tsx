@@ -12,6 +12,7 @@ type DialogProps = {
   children: ReactNode
   className?: string
   variant?: 'paper' | 'dark'
+  size?: 'default' | 'wide'
 }
 
 export function Dialog({
@@ -22,6 +23,7 @@ export function Dialog({
   children,
   className = '',
   variant = 'paper',
+  size = 'default',
 }: DialogProps) {
   const titleId = useId()
   const panelRef = useRef<HTMLDivElement | null>(null)
@@ -78,7 +80,7 @@ export function Dialog({
     >
       <div
         ref={panelRef}
-        className={`dialog ${variant === 'dark' ? 'theme-dark' : ''} ${className}`}
+        className={`dialog dialog--${size} ${variant === 'dark' ? 'theme-dark' : ''} ${className}`}
         role="dialog"
         aria-modal="true"
         aria-labelledby={titleId}

@@ -155,10 +155,13 @@ def docx_text(path: str) -> str:
                 continue
             width = max(len(r) for r in rows)
             rows = [r + [""] * (width - len(r)) for r in rows]
-            out.append("| " + " | ".join(rows[0]) + " |")
-            out.append("| " + " | ".join(["---"] * width) + " |")
+            table_lines = [
+                "| " + " | ".join(rows[0]) + " |",
+                "| " + " | ".join(["---"] * width) + " |",
+            ]
             for r in rows[1:]:
-                out.append("| " + " | ".join(r) + " |")
+                table_lines.append("| " + " | ".join(r) + " |")
+            out.append("\n".join(table_lines))
 
     text = "\n\n".join(out)
     text = re.sub(r"\n{3,}", "\n\n", text)

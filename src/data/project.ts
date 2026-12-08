@@ -27,7 +27,7 @@ export const metrics = [
   { value: '06', label: 'integrantes' },
   { value: '14', label: 'requisitos funcionales' },
   { value: '07', label: 'requisitos no funcionales' },
-  { value: '17', label: 'tablas del modelo' },
+  { value: '17', label: 'tablas oficiales' },
   { value: '12', label: 'diagramas estructurados' },
   { value: '12', label: 'diagramas UML' },
 ] as const
@@ -197,7 +197,7 @@ export const stack = [
   {
     name: 'PostgreSQL',
     category: 'Base de datos',
-    note: 'Modelo relacional de 17 tablas en Supabase.',
+    note: 'Modelo relacional oficial de 17 tablas en Supabase.',
   },
   {
     name: 'Render',
@@ -227,7 +227,7 @@ export const architecture = [
   {
     layer: 'Datos',
     content:
-      'Base de datos relacional con las 17 tablas del modelo entidad-relación.',
+      'Base de datos relacional con las 17 tablas oficiales del modelo entidad-relación.',
     note: 'Integridad con claves foráneas y datos centralizados.',
   },
 ] as const

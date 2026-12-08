@@ -159,6 +159,7 @@ export function Closing() {
         onClose={() => setVideoOpen(false)}
         title={hasVideo ? 'Video de presentación' : 'Video de presentación · próximamente'}
         subtitle={hasVideo ? 'Demostración del sistema' : 'Pendiente de publicación'}
+        size={hasVideo ? 'wide' : 'default'}
         className={hasVideo ? 'max-w-5xl' : ''}
       >
         {hasVideo && embed ? (

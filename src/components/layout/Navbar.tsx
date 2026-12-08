@@ -73,6 +73,42 @@ export function Navbar() {
     return () => document.removeEventListener('pointerdown', onPointerDown)
   }, [])
 
+  useEffect(() => {
+    if (!openDropdown) return
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') {
+        event.preventDefault()
+        setOpenDropdown(null)
+      }
+    }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  }, [openDropdown])
+
+  useEffect(() => {
+    if (!mobileOpen) return
+    const main = document.querySelector('main')
+    const footer = document.querySelector('footer')
+    main?.setAttribute('inert', '')
+    main?.setAttribute('aria-hidden', 'true')
+    footer?.setAttribute('inert', '')
+    footer?.setAttribute('aria-hidden', 'true')
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') {
+        event.preventDefault()
+        setMobileOpen(false)
+      }
+    }
+    window.addEventListener('keydown', onKey)
+    return () => {
+      main?.removeAttribute('inert')
+      main?.removeAttribute('aria-hidden')
+      footer?.removeAttribute('inert')
+      footer?.removeAttribute('aria-hidden')
+      window.removeEventListener('keydown', onKey)
+    }
+  }, [mobileOpen])
+
   const goTo = (id: string) => {
     setMobileOpen(false)
     setOpenDropdown(null)
@@ -121,6 +157,7 @@ export function Navbar() {
               <button
                 type="button"
                 className={`nav-link ${active === 'estructurado' ? 'is-active' : ''}`}
+                aria-label="Análisis y diseño estructurado"
                 aria-expanded={openDropdown === 'structured'}
                 aria-haspopup="menu"
                 onClick={() =>
@@ -128,7 +165,7 @@ export function Navbar() {
                 }
               >
                 <NavIcon id="estructurado" />
-                <span className="nav-link-label">Análisis y diseño estructurado</span>
+                <span className="nav-link-label">Estructurado</span>
                 <ChevronDown size={12} />
               </button>
               <div className="nav-menu" role="menu" aria-label="Submodelos estructurados">
@@ -137,10 +174,10 @@ export function Navbar() {
                     key={tab.id}
                     type="button"
                     role="menuitem"
+                    title={tab.hint}
                     onClick={() => pickStructured(tab.id)}
                   >
                     <strong>{tab.label}</strong>
-                    <small>{tab.hint}</small>
                   </button>
                 ))}
               </div>
@@ -158,12 +195,13 @@ export function Navbar() {
               <button
                 type="button"
                 className={`nav-link ${active === 'poo' ? 'is-active' : ''}`}
+                aria-label="Modelo OO · Orientado a objetos"
                 aria-expanded={openDropdown === 'oop'}
                 aria-haspopup="menu"
                 onClick={() => setOpenDropdown((current) => (current === 'oop' ? null : 'oop'))}
               >
                 <NavIcon id="poo" />
-                <span className="nav-link-label">Modelo orientado a objetos</span>
+                <span className="nav-link-label">Modelo OO</span>
                 <ChevronDown size={12} />
               </button>
               <div className="nav-menu" role="menu" aria-label="Submodelos del análisis orientado a objetos">
@@ -172,10 +210,10 @@ export function Navbar() {
                     key={tab.id}
                     type="button"
                     role="menuitem"
+                    title={tab.hint}
                     onClick={() => pickOop(tab.id)}
                   >
-                    <strong>{tab.label}</strong>
-                    <small>{tab.hint}</small>
+                    <strong>{tab.section} · {tab.label}</strong>
                   </button>
                 ))}
               </div>
@@ -270,7 +308,7 @@ export function Navbar() {
             <div className="nav-mobile-sub">
               {oopDiagramTabs.map((tab) => (
                 <button key={tab.id} type="button" onClick={() => pickOop(tab.id)}>
-                  {tab.label}
+                  {tab.section} · {tab.label}
                 </button>
               ))}
             </div>

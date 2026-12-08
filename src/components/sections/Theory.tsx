@@ -140,7 +140,9 @@ export function Theory() {
                 La versión en línea no usa un servidor propio: Supabase concentra
                 autenticación, base de datos PostgreSQL y servicios en tiempo real.
                 Render publica el frontend. Los roles del sistema son admin,
-                mesero, cocinero y cajero.
+                mesero, cocinero y cajero. Las responsabilidades del Jefe de
+                turno del modelo académico se distribuyen entre Admin
+                (administración) y Cajero (cobro).
               </p>
             </div>
             <div className="role-list">

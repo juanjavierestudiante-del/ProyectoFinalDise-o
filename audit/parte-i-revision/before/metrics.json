@@ -1,0 +1,410 @@
+[
+  {
+    "width": 1440,
+    "name": "parte-i-section",
+    "file": "1440-parte-i-section.jpg"
+  },
+  {
+    "width": 1440,
+    "name": "parte-i-modal-top",
+    "file": "1440-parte-i-modal-top.jpg"
+  },
+  {
+    "width": 1440,
+    "name": "parte-i-toc",
+    "file": "1440-parte-i-toc.jpg"
+  },
+  {
+    "width": 1440,
+    "name": "parte-i-method",
+    "file": "1440-parte-i-method.jpg"
+  },
+  {
+    "width": 1440,
+    "name": "parte-i-table",
+    "file": "1440-parte-i-table.jpg"
+  },
+  {
+    "width": 1440,
+    "name": "parte-i-planning",
+    "file": "1440-parte-i-planning.jpg"
+  },
+  {
+    "width": 1440,
+    "name": "parte-i-schedule",
+    "file": "1440-parte-i-schedule.jpg"
+  },
+  {
+    "width": 1440,
+    "name": "parte-i-figure-1",
+    "file": "1440-parte-i-figure-1.jpg"
+  },
+  {
+    "width": 1440,
+    "name": "parte-i-tree-dialog",
+    "file": "1440-parte-i-tree-dialog.jpg"
+  },
+  {
+    "width": 1440,
+    "name": "parte-i-gantt-dialog",
+    "file": "1440-parte-i-gantt-dialog.jpg"
+  },
+  {
+    "width": 1440,
+    "summary": {
+      "modalMetrics": {
+        "dialogWidth": 1020,
+        "dialogHeight": 810,
+        "bodyClientHeight": 712,
+        "bodyScrollHeight": 6173,
+        "h2": {
+          "color": "rgb(17, 15, 13)",
+          "size": "36px",
+          "weight": "400",
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        "h3": {
+          "color": "rgb(17, 15, 13)",
+          "size": "17.92px",
+          "weight": "700",
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        "h4": {
+          "color": "rgb(17, 15, 13)",
+          "size": "15.2px",
+          "weight": "700",
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        "th": {
+          "color": "rgb(58, 51, 45)",
+          "size": "9px",
+          "weight": "700",
+          "bg": "rgb(239, 231, 216)"
+        },
+        "hasCover": true,
+        "overflow": false
+      },
+      "toc": {
+        "lists": 1,
+        "items": 11,
+        "text": "Generalidades y marco teórico — 3 1.1 Introducción — 3 1.2 Antecedentes — 3 1.3 Planteamiento del problema — 4 1.4 Árbol de problemas — 4 1.5 Formulación del problema — 5 1.6 Propósito del estudio — 6 1.7 Método, medios e instrumentos de in"
+      },
+      "tree": {
+        "dialogWidth": 760,
+        "imgWidth": 710,
+        "natural": 1877
+      },
+      "gantt": {
+        "dialogWidth": 760,
+        "imgWidth": 710,
+        "natural": 1705
+      }
+    }
+  },
+  {
+    "width": 1024,
+    "name": "parte-i-section",
+    "file": "1024-parte-i-section.jpg"
+  },
+  {
+    "width": 1024,
+    "name": "parte-i-modal-top",
+    "file": "1024-parte-i-modal-top.jpg"
+  },
+  {
+    "width": 1024,
+    "name": "parte-i-toc",
+    "file": "1024-parte-i-toc.jpg"
+  },
+  {
+    "width": 1024,
+    "name": "parte-i-method",
+    "file": "1024-parte-i-method.jpg"
+  },
+  {
+    "width": 1024,
+    "name": "parte-i-table",
+    "file": "1024-parte-i-table.jpg"
+  },
+  {
+    "width": 1024,
+    "name": "parte-i-planning",
+    "file": "1024-parte-i-planning.jpg"
+  },
+  {
+    "width": 1024,
+    "name": "parte-i-schedule",
+    "file": "1024-parte-i-schedule.jpg"
+  },
+  {
+    "width": 1024,
+    "name": "parte-i-figure-1",
+    "file": "1024-parte-i-figure-1.jpg"
+  },
+  {
+    "width": 1024,
+    "name": "parte-i-tree-dialog",
+    "file": "1024-parte-i-tree-dialog.jpg"
+  },
+  {
+    "width": 1024,
+    "name": "parte-i-gantt-dialog",
+    "file": "1024-parte-i-gantt-dialog.jpg"
+  },
+  {
+    "width": 1024,
+    "summary": {
+      "modalMetrics": {
+        "dialogWidth": 962.5625,
+        "dialogHeight": 691.1875,
+        "bodyClientHeight": 603,
+        "bodyScrollHeight": 6004,
+        "h2": {
+          "color": "rgb(17, 15, 13)",
+          "size": "27.2px",
+          "weight": "400",
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        "h3": {
+          "color": "rgb(17, 15, 13)",
+          "size": "17.92px",
+          "weight": "700",
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        "h4": {
+          "color": "rgb(17, 15, 13)",
+          "size": "15.2px",
+          "weight": "700",
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        "th": {
+          "color": "rgb(58, 51, 45)",
+          "size": "9px",
+          "weight": "700",
+          "bg": "rgb(239, 231, 216)"
+        },
+        "hasCover": true,
+        "overflow": false
+      },
+      "toc": {
+        "lists": 1,
+        "items": 11,
+        "text": "Generalidades y marco teórico — 3 1.1 Introducción — 3 1.2 Antecedentes — 3 1.3 Planteamiento del problema — 4 1.4 Árbol de problemas — 4 1.5 Formulación del problema — 5 1.6 Propósito del estudio — 6 1.7 Método, medios e instrumentos de in"
+      },
+      "tree": {
+        "dialogWidth": 760,
+        "imgWidth": 710,
+        "natural": 1877
+      },
+      "gantt": {
+        "dialogWidth": 760,
+        "imgWidth": 710,
+        "natural": 1705
+      }
+    }
+  },
+  {
+    "width": 768,
+    "name": "parte-i-section",
+    "file": "768-parte-i-section.jpg"
+  },
+  {
+    "width": 768,
+    "name": "parte-i-modal-top",
+    "file": "768-parte-i-modal-top.jpg"
+  },
+  {
+    "width": 768,
+    "name": "parte-i-toc",
+    "file": "768-parte-i-toc.jpg"
+  },
+  {
+    "width": 768,
+    "name": "parte-i-method",
+    "file": "768-parte-i-method.jpg"
+  },
+  {
+    "width": 768,
+    "name": "parte-i-table",
+    "file": "768-parte-i-table.jpg"
+  },
+  {
+    "width": 768,
+    "name": "parte-i-planning",
+    "file": "768-parte-i-planning.jpg"
+  },
+  {
+    "width": 768,
+    "name": "parte-i-schedule",
+    "file": "768-parte-i-schedule.jpg"
+  },
+  {
+    "width": 768,
+    "name": "parte-i-figure-1",
+    "file": "768-parte-i-figure-1.jpg"
+  },
+  {
+    "width": 768,
+    "name": "parte-i-tree-dialog",
+    "file": "768-parte-i-tree-dialog.jpg"
+  },
+  {
+    "width": 768,
+    "name": "parte-i-gantt-dialog",
+    "file": "768-parte-i-gantt-dialog.jpg"
+  },
+  {
+    "width": 768,
+    "summary": {
+      "modalMetrics": {
+        "dialogWidth": 721.9375,
+        "dialogHeight": 900,
+        "bodyClientHeight": 813,
+        "bodyScrollHeight": 6597,
+        "h2": {
+          "color": "rgb(17, 15, 13)",
+          "size": "27.2px",
+          "weight": "400",
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        "h3": {
+          "color": "rgb(17, 15, 13)",
+          "size": "17.92px",
+          "weight": "700",
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        "h4": {
+          "color": "rgb(17, 15, 13)",
+          "size": "15.2px",
+          "weight": "700",
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        "th": {
+          "color": "rgb(58, 51, 45)",
+          "size": "9px",
+          "weight": "700",
+          "bg": "rgb(239, 231, 216)"
+        },
+        "hasCover": true,
+        "overflow": false
+      },
+      "toc": {
+        "lists": 1,
+        "items": 11,
+        "text": "Generalidades y marco teórico — 3 1.1 Introducción — 3 1.2 Antecedentes — 3 1.3 Planteamiento del problema — 4 1.4 Árbol de problemas — 4 1.5 Formulación del problema — 5 1.6 Propósito del estudio — 6 1.7 Método, medios e instrumentos de in"
+      },
+      "tree": {
+        "dialogWidth": 721.9375,
+        "imgWidth": 671.9375,
+        "natural": 1877
+      },
+      "gantt": {
+        "dialogWidth": 721.9375,
+        "imgWidth": 671.9375,
+        "natural": 1705
+      }
+    }
+  },
+  {
+    "width": 390,
+    "name": "parte-i-section",
+    "file": "390-parte-i-section.jpg"
+  },
+  {
+    "width": 390,
+    "name": "parte-i-modal-top",
+    "file": "390-parte-i-modal-top.jpg"
+  },
+  {
+    "width": 390,
+    "name": "parte-i-toc",
+    "file": "390-parte-i-toc.jpg"
+  },
+  {
+    "width": 390,
+    "name": "parte-i-method",
+    "file": "390-parte-i-method.jpg"
+  },
+  {
+    "width": 390,
+    "name": "parte-i-table",
+    "file": "390-parte-i-table.jpg"
+  },
+  {
+    "width": 390,
+    "name": "parte-i-planning",
+    "file": "390-parte-i-planning.jpg"
+  },
+  {
+    "width": 390,
+    "name": "parte-i-schedule",
+    "file": "390-parte-i-schedule.jpg"
+  },
+  {
+    "width": 390,
+    "name": "parte-i-figure-1",
+    "file": "390-parte-i-figure-1.jpg"
+  },
+  {
+    "width": 390,
+    "name": "parte-i-tree-dialog",
+    "file": "390-parte-i-tree-dialog.jpg"
+  },
+  {
+    "width": 390,
+    "name": "parte-i-gantt-dialog",
+    "file": "390-parte-i-gantt-dialog.jpg"
+  },
+  {
+    "width": 390,
+    "summary": {
+      "modalMetrics": {
+        "dialogWidth": 366,
+        "dialogHeight": 824,
+        "bodyClientHeight": 699,
+        "bodyScrollHeight": 10885,
+        "h2": {
+          "color": "rgb(17, 15, 13)",
+          "size": "27.2px",
+          "weight": "400",
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        "h3": {
+          "color": "rgb(17, 15, 13)",
+          "size": "17.92px",
+          "weight": "700",
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        "h4": {
+          "color": "rgb(17, 15, 13)",
+          "size": "15.2px",
+          "weight": "700",
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        "th": {
+          "color": "rgb(58, 51, 45)",
+          "size": "9px",
+          "weight": "700",
+          "bg": "rgb(239, 231, 216)"
+        },
+        "hasCover": true,
+        "overflow": false
+      },
+      "toc": {
+        "lists": 1,
+        "items": 11,
+        "text": "Generalidades y marco teórico — 3 1.1 Introducción — 3 1.2 Antecedentes — 3 1.3 Planteamiento del problema — 4 1.4 Árbol de problemas — 4 1.5 Formulación del problema — 5 1.6 Propósito del estudio — 6 1.7 Método, medios e instrumentos de in"
+      },
+      "tree": {
+        "dialogWidth": 366,
+        "imgWidth": 316,
+        "natural": 1877
+      },
+      "gantt": {
+        "dialogWidth": 366,
+        "imgWidth": 316,
+        "natural": 1705
+      }
+    }
+  }
+]

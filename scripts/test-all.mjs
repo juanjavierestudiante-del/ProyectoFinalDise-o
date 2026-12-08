@@ -113,7 +113,7 @@ report.oopQuickLink = await page
   .getByRole('tab', { name: 'Clases' })
   .getAttribute('aria-selected')
 
-await page.getByRole('button', { name: /Modelo orientado a objetos/i }).first().click()
+await page.getByRole('button', { name: /Orientado a objetos/i }).first().click()
 await page.waitForTimeout(250)
 await page.getByRole('menuitem', { name: /Secuencia/i }).first().click()
 await page.waitForTimeout(900)

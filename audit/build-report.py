@@ -89,11 +89,10 @@ PROBLEMS = [
     },
     {
         "id": "P3",
-        "title": "Contraste insuficiente en badges y captions de diagramas destacados",
+        "title": "Contraste insuficiente en badges y captions de los paneles OOP",
         "severity": "Alta",
         "res": "1440, 1024, 768, 390",
         "components": [
-            "src/components/sections/Structured.tsx",
             "src/components/sections/OOP.tsx",
             "src/styles/index.css (.diagram-body p, .badge-gold, .section-dark .diagram-body p)",
         ],
@@ -107,13 +106,15 @@ PROBLEMS = [
         ],
         "detail": (
             "Axe detecta color-contrast serious en .diagram-body > .badge-gold.badge y en el "
-            "caption .mt-3. Ratios medidos: badge 1.70:1; caption OOP 2.44:1; caption "
-            "estructurado 4.30:1; párrafo extra de Clases 2.44:1. El fondo de .diagram-feature "
-            "es --paper y los textos usan colores pensados para fondo oscuro."
+            "caption .mt-3 de los paneles OOP con diagrama destacado. Ratios medidos: badge "
+            "1.70:1; caption OOP 2.44:1; párrafo extra de Clases 2.44:1. El fondo de "
+            ".diagram-feature es --paper y los textos usan colores pensados para fondo oscuro. "
+            "La sección estructurada pasa cuando la animación de reveal termina (badge 5.63:1, "
+            "caption 5.05:1)."
         ),
         "recommendation": (
-            "Usar --ink o --muted con contraste ≥ 4.5 sobre paper, oscurecer el badge y añadir "
-            "un escaneo axe que desplace el diagrama destacado al viewport antes de ejecutar."
+            "Usar --muted y --gold-ink sobre paper en .section-dark .diagram-feature, y añadir "
+            "un escaneo axe que espere el reveal y desplace el diagrama al viewport."
         ),
     },
     {
@@ -923,7 +924,7 @@ def build_html() -> str:
     <section id="accesibilidad">
       <div class="wrap">
         <h2>Resultados de accesibilidad</h2>
-        <p>El script existente pasa en sus cuatro estados, pero no cubre el feature visible. El escaneo complementario con axe y scroll al diagrama detecta contraste insuficiente.</p>
+        <p>El script existente pasa en sus cuatro estados, pero no cubre el feature visible. El escaneo complementario con axe y scroll al diagrama detecta contraste insuficiente en los paneles OOP; el modelo ambiental estructurado pasa al asentar el reveal.</p>
         <h3>Script existente</h3>
         {a11y_existing}
         <h3>Escaneo del documento por resolución</h3>
@@ -1174,7 +1175,7 @@ def build_markdown() -> str:
         "",
         f"**P1 — Tablas Markdown.** `scripts/extract_assets.py` (`docx_text`) une las filas con `\\n\\n`; GFM exige el separador inmediatamente después de la cabecera. Evidencia: `audit/screenshots/{RUN}/1440-parte-iii-tables.jpg` y `390-parte-i-tables.jpg`.",
         "",
-        "**P3 — Contraste.** Axe detecta `color-contrast` serious en `.diagram-body > .badge-gold.badge` y `.mt-3`. Ratios: badge 1.70:1; caption OOP 2.44:1; caption estructurado 4.30:1; párrafo extra de Clases 2.44:1. El test `scripts/a11y.mjs` pasa porque no desplaza el feature al viewport.",
+        "**P3 — Contraste.** Axe detecta `color-contrast` serious en `.diagram-body > .badge-gold.badge` y `.mt-3` de los paneles OOP. Ratios: badge 1.70:1; caption OOP 2.44:1; párrafo extra de Clases 2.44:1. El test `scripts/a11y.mjs` anterior pasaba porque no desplazaba el feature al viewport. La sección estructurada pasa al asentar el reveal (badge 5.63:1, caption 5.05:1).",
         "",
         "**P7–P10 — Presentación.** P7: el `PanelHead` (24–30 px) queda por debajo del título del diagrama (30–48 px) y las modales repiten el título como H2. P8: el modal de clase mide 1020 px con 828 px de contenido. P9: la navbar de escritorio concentra seis etiquetas largas y el dropdown OOP mide 268×480 px. P10: la portada de Parte I usa H3 en mayúsculas para todos los datos, sin jerarquía de portada.",
         "",
@@ -1257,7 +1258,7 @@ Identidad editorial fuerte y coherente: serif display, papel cálido, terracota/
 
 1. **P1 · Tablas Markdown sin renderizar** (Alta): `scripts/extract_assets.py` inserta líneas en blanco entre filas; GFM no reconoce las tablas. Se ven pipes en Parte I y III. Archivos: `src/content/parte-i.md`, `parte-iii.md`, `DetailModal.tsx`.
 2. **P2 · Overflow del DFD 0 a 390 px** (Alta): documento 407 vs viewport 390; `DFD0Diagram.tsx`, `.diagram-feature`. Etiquetas Mesero/Cocinero/Cajero cortadas.
-3. **P3 · Contraste insuficiente en diagramas destacados** (Alta): axe serious en badge/caption; ratios 1.70:1 y 2.44:1. Archivos: `Structured.tsx`, `OOP.tsx`, `.diagram-body p`.
+3. **P3 · Contraste insuficiente en paneles OOP** (Alta): axe serious en badge/caption; ratios 1.70:1 y 2.44:1. Archivos: `OOP.tsx`, `.diagram-body p`.
 4. **P4 · Tabs OOP en 3 filas a 390 px** (Media): 140 px de alto; grupo 3.5 dividido. `Tabs.tsx`, `.tab`.
 5. **P5 · Tabs estructuradas apiladas a 390 px** (Media): una por fila; se pierde la metáfora de pestañas. `Structured.tsx`.
 6. **P6 · Diagramas inline ilegibles a 390 px** (Media): secuencia/actividades/clases como miniaturas; el zoom está debajo del pliegue.
@@ -1304,7 +1305,7 @@ La correspondencia es correcta. «Modelo de comportamiento y datos» es una etiq
 - **responsive:** sin overflow en 1440, 1360, 1280, 1240, 1024, 768, 560, 390.
 - **overflow.mjs:** 390 = 390; no activa la pestaña estructurada.
 - **a11y.mjs:** 0 violaciones en home/structured/oop/lightbox; cobertura incompleta.
-- **axe complementario:** home 0; OOP con feature visible 1 serious/2 nodos; Casos 2, Clases 3, Secuencia 2; Modelo ambiental 2.
+- **axe complementario:** home 0; OOP con feature visible 1 serious/2 nodos; Casos 2, Clases 3, Secuencia 2; Modelo ambiental 0 al asentar el reveal.
 
 ## 7. Rutas de capturas clave
 

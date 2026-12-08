@@ -1,0 +1,569 @@
+[
+  {
+    "width": 1440,
+    "name": "home",
+    "file": "1440-home.jpg"
+  },
+  {
+    "width": 1440,
+    "name": "parte-i-modal",
+    "file": "1440-parte-i-modal.jpg"
+  },
+  {
+    "width": 1440,
+    "name": "structured-dfd",
+    "file": "1440-structured-dfd.jpg"
+  },
+  {
+    "width": 1440,
+    "name": "oop-tabs",
+    "file": "1440-oop-tabs.jpg"
+  },
+  {
+    "width": 1440,
+    "name": "oop-casos",
+    "file": "1440-oop-casos.jpg"
+  },
+  {
+    "width": 1440,
+    "name": "oop-clases",
+    "file": "1440-oop-clases.jpg"
+  },
+  {
+    "width": 1440,
+    "name": "oop-secuencia",
+    "file": "1440-oop-secuencia.jpg"
+  },
+  {
+    "width": 1440,
+    "name": "oop-estados",
+    "file": "1440-oop-estados.jpg"
+  },
+  {
+    "width": 1440,
+    "name": "oop-actividades",
+    "file": "1440-oop-actividades.jpg"
+  },
+  {
+    "width": 1440,
+    "name": "oop-arquitectura",
+    "file": "1440-oop-arquitectura.jpg"
+  },
+  {
+    "width": 1440,
+    "name": "oop-class-detail",
+    "file": "1440-oop-class-detail.jpg"
+  },
+  {
+    "width": 1440,
+    "name": "oop-lightbox",
+    "file": "1440-oop-lightbox.jpg"
+  },
+  {
+    "width": 1440,
+    "name": "nav-oop",
+    "file": "1440-nav-oop.jpg",
+    "menu": {
+      "width": 270,
+      "height": 206.875
+    }
+  },
+  {
+    "width": 1440,
+    "name": "footer",
+    "file": "1440-footer.jpg"
+  },
+  {
+    "width": 1440,
+    "summary": {
+      "docWidth": 1440,
+      "innerWidth": 1440,
+      "overflow": false,
+      "dfd": {
+        "stageClient": 862,
+        "stageScroll": 862,
+        "tabsHeight": 44.671875
+      },
+      "tabs": {
+        "tabsHeight": 44.671875,
+        "rows": 1,
+        "tabsScrollWidth": 1280,
+        "tabsClientWidth": 1280
+      },
+      "panelMetrics": {
+        "oop-casos": {
+          "featureTitle": "Diagrama de casos de uso",
+          "panelTitle": "3.3Modelo de casos de uso",
+          "stageClient": 862,
+          "stageScroll": 862
+        },
+        "oop-clases": {
+          "featureTitle": "Diagrama de clases",
+          "panelTitle": "3.4Modelo estructural: diagrama de clases",
+          "stageClient": 862,
+          "stageScroll": 862
+        },
+        "oop-secuencia": {
+          "featureTitle": "Diagrama de secuencia · Reservar mesa (CU-03)",
+          "panelTitle": "3.5.1Diagramas de secuencia",
+          "stageClient": 862,
+          "stageScroll": 862
+        },
+        "oop-estados": {
+          "stageClient": 629,
+          "stageScroll": 629
+        },
+        "oop-actividades": {
+          "stageClient": 629,
+          "stageScroll": 629
+        },
+        "oop-arquitectura": {
+          "stageClient": 629,
+          "stageScroll": 629
+        }
+      },
+      "partI": {
+        "dialogWidth": 1020,
+        "dialogHeight": 810,
+        "bodyClientHeight": 712,
+        "bodyScrollHeight": 6210,
+        "coverH3": 16
+      },
+      "classModal": {
+        "dialogWidth": 1020,
+        "dialogHeight": 722.609375,
+        "h2s": [
+          "Persona",
+          "Persona"
+        ]
+      },
+      "consoleErrors": []
+    }
+  },
+  {
+    "width": 1024,
+    "name": "home",
+    "file": "1024-home.jpg"
+  },
+  {
+    "width": 1024,
+    "name": "parte-i-modal",
+    "file": "1024-parte-i-modal.jpg"
+  },
+  {
+    "width": 1024,
+    "name": "structured-dfd",
+    "file": "1024-structured-dfd.jpg"
+  },
+  {
+    "width": 1024,
+    "name": "oop-tabs",
+    "file": "1024-oop-tabs.jpg"
+  },
+  {
+    "width": 1024,
+    "name": "oop-casos",
+    "file": "1024-oop-casos.jpg"
+  },
+  {
+    "width": 1024,
+    "name": "oop-clases",
+    "file": "1024-oop-clases.jpg"
+  },
+  {
+    "width": 1024,
+    "name": "oop-secuencia",
+    "file": "1024-oop-secuencia.jpg"
+  },
+  {
+    "width": 1024,
+    "name": "oop-estados",
+    "file": "1024-oop-estados.jpg"
+  },
+  {
+    "width": 1024,
+    "name": "oop-actividades",
+    "file": "1024-oop-actividades.jpg"
+  },
+  {
+    "width": 1024,
+    "name": "oop-arquitectura",
+    "file": "1024-oop-arquitectura.jpg"
+  },
+  {
+    "width": 1024,
+    "name": "oop-class-detail",
+    "file": "1024-oop-class-detail.jpg"
+  },
+  {
+    "width": 1024,
+    "name": "oop-lightbox",
+    "file": "1024-oop-lightbox.jpg"
+  },
+  {
+    "width": 1024,
+    "name": "mobile-menu",
+    "file": "1024-mobile-menu.jpg"
+  },
+  {
+    "width": 1024,
+    "name": "mobile-menu-oop",
+    "file": "1024-mobile-menu-oop.jpg"
+  },
+  {
+    "width": 1024,
+    "name": "footer",
+    "file": "1024-footer.jpg"
+  },
+  {
+    "width": 1024,
+    "summary": {
+      "docWidth": 1024,
+      "innerWidth": 1024,
+      "overflow": false,
+      "dfd": {
+        "stageClient": 634,
+        "stageScroll": 634,
+        "tabsHeight": 44.671875
+      },
+      "tabs": {
+        "tabsHeight": 44.671875,
+        "rows": 1,
+        "tabsScrollWidth": 942,
+        "tabsClientWidth": 942
+      },
+      "panelMetrics": {
+        "oop-casos": {
+          "featureTitle": "Diagrama de casos de uso",
+          "panelTitle": "3.3Modelo de casos de uso",
+          "stageClient": 634,
+          "stageScroll": 634
+        },
+        "oop-clases": {
+          "featureTitle": "Diagrama de clases",
+          "panelTitle": "3.4Modelo estructural: diagrama de clases",
+          "stageClient": 634,
+          "stageScroll": 634
+        },
+        "oop-secuencia": {
+          "featureTitle": "Diagrama de secuencia · Reservar mesa (CU-03)",
+          "panelTitle": "3.5.1Diagramas de secuencia",
+          "stageClient": 634,
+          "stageScroll": 634
+        },
+        "oop-estados": {
+          "stageClient": 460,
+          "stageScroll": 460
+        },
+        "oop-actividades": {
+          "stageClient": 460,
+          "stageScroll": 460
+        },
+        "oop-arquitectura": {
+          "stageClient": 460,
+          "stageScroll": 460
+        }
+      },
+      "partI": {
+        "dialogWidth": 962.5625,
+        "dialogHeight": 691.1875,
+        "bodyClientHeight": 603,
+        "bodyScrollHeight": 6121,
+        "coverH3": 16
+      },
+      "classModal": {
+        "dialogWidth": 962.5625,
+        "dialogHeight": 681.5,
+        "h2s": [
+          "Persona",
+          "Persona"
+        ]
+      },
+      "consoleErrors": []
+    }
+  },
+  {
+    "width": 768,
+    "name": "home",
+    "file": "768-home.jpg"
+  },
+  {
+    "width": 768,
+    "name": "parte-i-modal",
+    "file": "768-parte-i-modal.jpg"
+  },
+  {
+    "width": 768,
+    "name": "structured-dfd",
+    "file": "768-structured-dfd.jpg"
+  },
+  {
+    "width": 768,
+    "name": "oop-tabs",
+    "file": "768-oop-tabs.jpg"
+  },
+  {
+    "width": 768,
+    "name": "oop-casos",
+    "file": "768-oop-casos.jpg"
+  },
+  {
+    "width": 768,
+    "name": "oop-clases",
+    "file": "768-oop-clases.jpg"
+  },
+  {
+    "width": 768,
+    "name": "oop-secuencia",
+    "file": "768-oop-secuencia.jpg"
+  },
+  {
+    "width": 768,
+    "name": "oop-estados",
+    "file": "768-oop-estados.jpg"
+  },
+  {
+    "width": 768,
+    "name": "oop-actividades",
+    "file": "768-oop-actividades.jpg"
+  },
+  {
+    "width": 768,
+    "name": "oop-arquitectura",
+    "file": "768-oop-arquitectura.jpg"
+  },
+  {
+    "width": 768,
+    "name": "oop-class-detail",
+    "file": "768-oop-class-detail.jpg"
+  },
+  {
+    "width": 768,
+    "name": "oop-lightbox",
+    "file": "768-oop-lightbox.jpg"
+  },
+  {
+    "width": 768,
+    "name": "mobile-menu",
+    "file": "768-mobile-menu.jpg"
+  },
+  {
+    "width": 768,
+    "name": "mobile-menu-oop",
+    "file": "768-mobile-menu-oop.jpg"
+  },
+  {
+    "width": 768,
+    "name": "footer",
+    "file": "768-footer.jpg"
+  },
+  {
+    "width": 768,
+    "summary": {
+      "docWidth": 768,
+      "innerWidth": 768,
+      "overflow": false,
+      "dfd": {
+        "stageClient": 705,
+        "stageScroll": 705,
+        "tabsHeight": 44.671875
+      },
+      "tabs": {
+        "tabsHeight": 92.34375,
+        "rows": 2,
+        "tabsScrollWidth": 707,
+        "tabsClientWidth": 707
+      },
+      "panelMetrics": {
+        "oop-casos": {
+          "featureTitle": "Diagrama de casos de uso",
+          "panelTitle": "3.3Modelo de casos de uso",
+          "stageClient": 705,
+          "stageScroll": 705
+        },
+        "oop-clases": {
+          "featureTitle": "Diagrama de clases",
+          "panelTitle": "3.4Modelo estructural: diagrama de clases",
+          "stageClient": 705,
+          "stageScroll": 705
+        },
+        "oop-secuencia": {
+          "featureTitle": "Diagrama de secuencia · Reservar mesa (CU-03)",
+          "panelTitle": "3.5.1Diagramas de secuencia",
+          "stageClient": 705,
+          "stageScroll": 705
+        },
+        "oop-estados": {
+          "stageClient": 705,
+          "stageScroll": 705
+        },
+        "oop-actividades": {
+          "stageClient": 705,
+          "stageScroll": 705
+        },
+        "oop-arquitectura": {
+          "stageClient": 705,
+          "stageScroll": 705
+        }
+      },
+      "partI": {
+        "dialogWidth": 721.9375,
+        "dialogHeight": 900,
+        "bodyClientHeight": 813,
+        "bodyScrollHeight": 6737,
+        "coverH3": 16
+      },
+      "classModal": {
+        "dialogWidth": 721.9375,
+        "dialogHeight": 679.90625,
+        "h2s": [
+          "Persona",
+          "Persona"
+        ]
+      },
+      "consoleErrors": []
+    }
+  },
+  {
+    "width": 390,
+    "name": "home",
+    "file": "390-home.jpg"
+  },
+  {
+    "width": 390,
+    "name": "parte-i-modal",
+    "file": "390-parte-i-modal.jpg"
+  },
+  {
+    "width": 390,
+    "name": "structured-dfd",
+    "file": "390-structured-dfd.jpg"
+  },
+  {
+    "width": 390,
+    "name": "oop-tabs",
+    "file": "390-oop-tabs.jpg"
+  },
+  {
+    "width": 390,
+    "name": "oop-casos",
+    "file": "390-oop-casos.jpg"
+  },
+  {
+    "width": 390,
+    "name": "oop-clases",
+    "file": "390-oop-clases.jpg"
+  },
+  {
+    "width": 390,
+    "name": "oop-secuencia",
+    "file": "390-oop-secuencia.jpg"
+  },
+  {
+    "width": 390,
+    "name": "oop-estados",
+    "file": "390-oop-estados.jpg"
+  },
+  {
+    "width": 390,
+    "name": "oop-actividades",
+    "file": "390-oop-actividades.jpg"
+  },
+  {
+    "width": 390,
+    "name": "oop-arquitectura",
+    "file": "390-oop-arquitectura.jpg"
+  },
+  {
+    "width": 390,
+    "name": "oop-class-detail",
+    "file": "390-oop-class-detail.jpg"
+  },
+  {
+    "width": 390,
+    "name": "oop-lightbox",
+    "file": "390-oop-lightbox.jpg"
+  },
+  {
+    "width": 390,
+    "name": "mobile-menu",
+    "file": "390-mobile-menu.jpg"
+  },
+  {
+    "width": 390,
+    "name": "mobile-menu-oop",
+    "file": "390-mobile-menu-oop.jpg"
+  },
+  {
+    "width": 390,
+    "name": "footer",
+    "file": "390-footer.jpg"
+  },
+  {
+    "width": 390,
+    "summary": {
+      "docWidth": 390,
+      "innerWidth": 390,
+      "overflow": false,
+      "dfd": {
+        "stageClient": 348,
+        "stageScroll": 712,
+        "tabsHeight": 92.34375
+      },
+      "tabs": {
+        "tabsHeight": 140.015625,
+        "rows": 3,
+        "tabsScrollWidth": 350,
+        "tabsClientWidth": 350
+      },
+      "panelMetrics": {
+        "oop-casos": {
+          "featureTitle": "Diagrama de casos de uso",
+          "panelTitle": "3.3Modelo de casos de uso",
+          "stageClient": 348,
+          "stageScroll": 348
+        },
+        "oop-clases": {
+          "featureTitle": "Diagrama de clases",
+          "panelTitle": "3.4Modelo estructural: diagrama de clases",
+          "stageClient": 348,
+          "stageScroll": 348
+        },
+        "oop-secuencia": {
+          "featureTitle": "Diagrama de secuencia · Reservar mesa (CU-03)",
+          "panelTitle": "3.5.1Diagramas de secuencia",
+          "stageClient": 348,
+          "stageScroll": 348
+        },
+        "oop-estados": {
+          "stageClient": 348,
+          "stageScroll": 348
+        },
+        "oop-actividades": {
+          "stageClient": 348,
+          "stageScroll": 348
+        },
+        "oop-arquitectura": {
+          "stageClient": 348,
+          "stageScroll": 348
+        }
+      },
+      "partI": {
+        "dialogWidth": 366,
+        "dialogHeight": 759.59375,
+        "bodyClientHeight": 635,
+        "bodyScrollHeight": 10861,
+        "coverH3": 16
+      },
+      "classModal": {
+        "dialogWidth": 366,
+        "dialogHeight": 679.90625,
+        "h2s": [
+          "Persona",
+          "Persona"
+        ]
+      },
+      "consoleErrors": []
+    }
+  }
+]

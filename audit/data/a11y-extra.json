@@ -72,18 +72,7 @@
     }
   ],
   "structuredFeatureScan": {
-    "violations": [
-      {
-        "id": "color-contrast",
-        "impact": "serious",
-        "help": "Elements must meet minimum color contrast ratio thresholds",
-        "nodes": 2,
-        "targets": [
-          ".diagram-body > .badge-gold.badge",
-          ".diagram-body > .mt-3"
-        ]
-      }
-    ],
+    "violations": [],
     "passes": 31,
     "incomplete": 2
   },
