@@ -28,18 +28,47 @@ type PanelProps = {
   onClass: (item: ClassCard) => void
 }
 
+type PanelHeadProps = {
+  number: string
+  title: string
+  hint: string
+  parent?: string
+}
+
+function PanelHead({ number, title, hint, parent }: PanelHeadProps) {
+  return (
+    <div className="border-b border-[var(--line-light)] pb-4">
+      <p className="font-mono text-[8px] uppercase tracking-[0.14em] text-[var(--muted-light)]">
+        {parent ?? `Sección ${number}`}
+      </p>
+      <h3 className="mt-2 font-display text-[clamp(1.5rem,2.2vw,1.9rem)] leading-tight text-[var(--paper)]">
+        <span className="mr-2 font-mono text-[11px] tracking-[0.08em] text-[var(--gold-2)]">
+          {number}
+        </span>
+        {title}
+      </h3>
+      <p className="mt-2 text-[11px] leading-relaxed text-[var(--muted-light)]">{hint}</p>
+    </div>
+  )
+}
+
 function CasosUsoPanel({ onOpen, onDetail }: PanelProps) {
   const diagram = oopByTab('casos-uso')[0]
 
   return (
     <div className="grid gap-6">
+      <PanelHead
+        number="3.3"
+        title="Modelo de casos de uso"
+        hint="Actores y funcionalidades del sistema"
+      />
       <Reveal className="diagram-feature">
         <div className="diagram-stage">
           <img src={diagramThumb(diagram)} alt={diagram.alt} loading="lazy" decoding="async" />
         </div>
         <div className="diagram-body">
           <span className="badge badge-gold">Original del blog · Parte III</span>
-          <h3 className="mt-4">Casos de uso</h3>
+          <h3 className="mt-4">Diagrama de casos de uso</h3>
           <p className="mt-3">{diagram.caption}</p>
           <div className="diagram-actions mt-4">
             <button type="button" className="btn btn-primary" onClick={() => onOpen(diagram)}>
@@ -73,6 +102,11 @@ function ClasesPanel({ onOpen, onDetail, onClass }: PanelProps) {
 
   return (
     <div className="grid gap-6">
+      <PanelHead
+        number="3.4"
+        title="Modelo estructural: diagrama de clases"
+        hint="Atributos, métodos y relaciones"
+      />
       <Reveal className="diagram-feature">
         <div className="diagram-stage">
           <ClassDiagram />
@@ -141,13 +175,19 @@ function SecuenciaPanel({ onOpen, onDetail }: PanelProps) {
 
   return (
     <div className="grid gap-6">
+      <PanelHead
+        parent="3.5 · Diagramas de comportamiento"
+        number="3.5.1"
+        title="Diagramas de secuencia"
+        hint="Interacción entre objetos: reserva, pedido y cobro"
+      />
       <Reveal className="diagram-feature">
         <div className="diagram-stage">
           <SequenceDiagram />
         </div>
         <div className="diagram-body">
           <span className="badge badge-gold">Original + recreación animada</span>
-          <h3 className="mt-4">Reservar mesa · CU-03</h3>
+          <h3 className="mt-4">Diagrama de secuencia · Reservar mesa (CU-03)</h3>
           <p className="mt-3">{featured.caption}</p>
           <div className="diagram-actions mt-4">
             <button type="button" className="btn btn-primary" onClick={() => onOpen(featured)}>
@@ -162,7 +202,7 @@ function SecuenciaPanel({ onOpen, onDetail }: PanelProps) {
 
       <div>
         <div className="theory-block-head border-[var(--line-light)]">
-          <h3 className="text-[var(--paper)]">Otras interacciones</h3>
+          <h3 className="text-[var(--paper)]">Otros diagramas de secuencia</h3>
           <span>Pedido/cocina y cobro/comprobante</span>
         </div>
         <div className="diagram-grid">
@@ -182,6 +222,12 @@ function EstadosPanel({ onOpen, onDetail }: PanelProps) {
 
   return (
     <div className="grid gap-6">
+      <PanelHead
+        parent="3.5 · Diagramas de comportamiento"
+        number="3.5.2"
+        title="Diagramas de estados"
+        hint="Ciclo de vida de Reserva, Pedido y Mesa"
+      />
       <div className="grid gap-3 lg:grid-cols-3">
         {stateFlows.map((flow, index) => (
           <Reveal key={flow.title} className="card" delay={index * 40}>
@@ -219,10 +265,16 @@ function ActividadesPanel({ onOpen, onDetail }: PanelProps) {
   const diagrams = oopByTab('actividades')
   return (
     <div className="grid gap-6">
+      <PanelHead
+        parent="3.5 · Diagramas de comportamiento"
+        number="3.5.3"
+        title="Diagramas de actividades"
+        hint="Reserva, pedido, cocina y cobro"
+      />
       <div className="grid gap-3 md:grid-cols-2">
         <Reveal className="card">
           <Play size={18} className="text-[var(--gold)]" />
-          <h4 className="mt-4 font-display text-[1.7rem]">Parte A</h4>
+          <h4 className="mt-4 font-display text-[1.7rem]">Parte A · Reserva y llegada</h4>
           <p className="mt-3 text-[12px] leading-relaxed text-[var(--muted-light)]">
             El cliente solicita la reserva; el sistema decide si hay mesa o propone
             otro horario. Al llegar, el mesero verifica la reserva y la mesa pasa a
@@ -231,7 +283,7 @@ function ActividadesPanel({ onOpen, onDetail }: PanelProps) {
         </Reveal>
         <Reveal className="card" delay={60}>
           <Boxes size={18} className="text-[var(--gold)]" />
-          <h4 className="mt-4 font-display text-[1.7rem]">Parte B</h4>
+          <h4 className="mt-4 font-display text-[1.7rem]">Parte B · Pedido, cocina y cobro</h4>
           <p className="mt-3 text-[12px] leading-relaxed text-[var(--muted-light)]">
             La comanda aparece en cocina, el cocinero marca listo, el mesero sirve y
             el jefe de turno cobra, emite el comprobante, registra la venta y libera
@@ -254,6 +306,11 @@ function ArquitecturaPanel({ onOpen, onDetail }: PanelProps) {
   const diagrams = oopByTab('arquitectura')
   return (
     <div className="grid gap-6">
+      <PanelHead
+        number="3.6"
+        title="Arquitectura del sistema"
+        hint="Componentes y despliegue"
+      />
       <div className="grid gap-3 md:grid-cols-3">
         {[
           ['Presentación', 'Portal del cliente y paneles por rol.'],
@@ -380,7 +437,7 @@ export function OOP() {
       <DetailModal
         open={docOpen}
         onClose={() => setDocOpen(false)}
-        title="Parte III · Análisis y Diseño Orientado a Objetos"
+        title="Parte III · Análisis y diseño orientado a objetos"
         subtitle="Texto completo del documento"
         markdown={parteIII}
         sourceUrl={DOC_URLS.parteIII}

@@ -40,13 +40,13 @@ const scan = async (label) => {
 
 const reports = [await scan('home')]
 
-await page.getByRole('button', { name: /Diseño Estructurado/i }).first().click()
-await page.getByRole('menuitem', { name: /Modelo de Comportamiento/i }).click()
+await page.getByRole('button', { name: /Estructurado/i }).first().click()
+await page.getByRole('menuitem', { name: /Modelo de comportamiento y datos/i }).click()
 await page.waitForTimeout(1600)
 reports.push(await scan('structured'))
 
-await page.getByRole('button', { name: /Modelo POO/i }).first().click()
-await page.getByRole('menuitem', { name: /Diagrama de Clases/i }).click()
+await page.getByRole('button', { name: /Modelo orientado a objetos/i }).first().click()
+await page.getByRole('menuitem', { name: /Clases/i }).click()
 await page.waitForTimeout(1600)
 reports.push(await scan('oop'))
 

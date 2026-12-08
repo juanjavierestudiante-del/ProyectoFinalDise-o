@@ -37,7 +37,7 @@ export function Footer() {
               Parte I · Generalidades
             </a>
             <a href={DOC_URLS.parteII} target="_blank" rel="noreferrer">
-              Parte II · Estructurado
+              Parte II · Análisis y diseño estructurado
             </a>
             <a href={DOC_URLS.parteIII} target="_blank" rel="noreferrer">
               Parte III · POO

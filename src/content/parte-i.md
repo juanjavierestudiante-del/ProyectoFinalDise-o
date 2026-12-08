@@ -32,31 +32,22 @@ Torrez Espinoza Franz Omar
 
 La Paz – Bolivia, 2026
 
-### TABLA DE CONTENIDO
+## Tabla de contenido
 
-### I. GENERALIDADES Y MARCO TEÓRICO3
+- 1. Generalidades y marco teórico — 3
+- 1.1 Introducción — 3
+- 1.2 Antecedentes — 3
+- 1.3 Planteamiento del problema — 4
+- 1.4 Árbol de problemas — 4
+- 1.5 Formulación del problema — 5
+- 1.6 Propósito del estudio — 6
+- 1.7 Método, medios e instrumentos de investigación — 6
+- 1.8 Planificación de actividades — 9
+- Bibliografía — 11
 
-### 1.1 Introducción3
+## 1. Generalidades y marco teórico
 
-### 1.2 Antecedentes3
-
-### 1.3 Planteamiento del problema4
-
-### 1.4 Árbol de problemas4
-
-### 1.5 Formulación del problema5
-
-### 1.6 Propósito del estudio6
-
-### 1.7 Método, medios e instrumentos de investigación6
-
-### 1.8 Planificación de actividades9
-
-### BIBLIOGRAFÍA11
-
-## I. GENERALIDADES Y MARCO TEÓRICO
-
-## 1.1 Introducción
+### 1.1 Introducción
 
 Los restaurantes son negocios en los que la calidad de la atención pesa tanto como la calidad de la comida. En una ciudad como La Paz, donde la gastronomía boliviana forma parte de la identidad cultural y recibe a vecinos y visitantes, un restaurante del centro histórico debe responder con rapidez, orden y buen trato a clientes que llegan en horarios y cantidades muy variables.
 
@@ -64,7 +55,7 @@ El presente proyecto desarrolla el análisis y el diseño de un sistema web de g
 
 El trabajo se desarrolla bajo los paradigmas del Análisis Estructurado y del Análisis y Diseño Orientado a Objetos con UML, de forma iterativa e incremental, y se publica progresivamente en un blog o sitio web. El proyecto completo se organiza en tres partes: la Parte I presenta las generalidades y el marco teórico; la Parte II desarrollará el análisis y diseño estructurado; y la Parte III, el análisis y diseño orientado a objetos. El presente documento corresponde a la Parte I.
 
-## 1.2 Antecedentes
+### 1.2 Antecedentes
 
 En los últimos años, muchos restaurantes han incorporado herramientas digitales para recibir reservas, tomar pedidos y emitir comprobantes, con el fin de reducir los tiempos de espera, evitar errores y conocer mejor a sus clientes. Estas herramientas van desde páginas web con formularios de reserva hasta sistemas de comandas electrónicas conectados con la cocina.
 
@@ -72,7 +63,7 @@ Popular Cocina Boliviana es un restaurante de comida tradicional boliviana ubica
 
 El restaurante ya cuenta con un registro electrónico de ventas, emite facturas y elabora reportes; sin embargo, no dispone de un sistema que gestione las reservas ni que coordine los pedidos entre el salón y la cocina. Este proyecto representa una oportunidad de integrar esos procesos partiendo del análisis de la operación real del restaurante y de las necesidades de sus usuarios.
 
-## 1.3 Planteamiento del problema
+### 1.3 Planteamiento del problema
 
 El restaurante cuenta con un registro electrónico de ventas, emite facturas y elabora reportes. Sin embargo, la atención en el salón depende de procesos manuales y de la comunicación verbal entre el personal: los pedidos se toman en el salón, se transmiten a la cocina y se cobran al final, sin un registro centralizado que permita saber en cada momento qué mesas están ocupadas o qué pedidos están pendientes, y sin una conexión directa con el registro de ventas.
 
@@ -80,7 +71,7 @@ A esto se suma la ausencia de un servicio de reservas. Los clientes no pueden as
 
 Estas situaciones generan errores en los pedidos, demoras entre el salón y la cocina, reproceso al pasar la información del pedido al registro de ventas, y falta de datos sobre reservas, ocupación de mesas y tiempos de atención para tomar decisiones. En consecuencia, disminuye la satisfacción del cliente y se pierden oportunidades de venta.
 
-## 1.4 Árbol de problemas
+### 1.4 Árbol de problemas
 
 La Figura 1 resume las causas y los efectos del problema central identificado. Las causas se ubican en la parte inferior del árbol y los efectos en la parte superior.
 
@@ -90,7 +81,7 @@ Figura 1
 
 Fuente: Elaboración propia.
 
-## 1.5 Formulación del problema
+### 1.5 Formulación del problema
 
 ¿Cómo mejorar la atención al cliente y el control de pedidos, mesas, cobros y facturación del restaurante Popular Cocina Boliviana, incorporando un servicio de reservas, mediante el análisis y diseño de un sistema web?
 
@@ -102,13 +93,13 @@ Preguntas de apoyo:
 
 ¿Qué modelos estructurados y orientados a objetos permiten representar y diseñar ese sistema?
 
-## 1.6 Propósito del estudio
+### 1.6 Propósito del estudio
 
-## 1.6.1 Objetivo general
+#### 1.6.1 Objetivo general
 
 Analizar y diseñar un sistema web de gestión de pedidos y reservas para el restaurante Popular Cocina Boliviana de la ciudad de La Paz, aplicando el Análisis Estructurado y el Análisis y Diseño Orientado a Objetos con UML.
 
-## 1.6.2 Objetivos específicos
+#### 1.6.2 Objetivos específicos
 
 1.Identificar los procesos actuales de atención, pedidos, cobro y facturación del restaurante y las necesidades de sus usuarios.
 
@@ -124,9 +115,9 @@ Analizar y diseñar un sistema web de gestión de pedidos y reservas para el res
 
 7.Publicar de forma iterativa e incremental el avance del trabajo en un blog o sitio web.
 
-## 1.7 Método, medios e instrumentos de investigación
+### 1.7 Método, medios e instrumentos de investigación
 
-## 1.7.1 Justificación
+#### 1.7.1 Justificación
 
 Social: los clientes podrán reservar mesa sin desplazarse y reducir su tiempo de espera, y el personal contará con una forma de trabajo más ordenada.
 
@@ -136,7 +127,7 @@ Técnica: el diseño modular y el uso de tecnologías web permiten implementar e
 
 Académica: el proyecto aplica de forma integrada el Análisis Estructurado y el Análisis y Diseño Orientado a Objetos sobre un caso real.
 
-## 1.7.2 Alcances y limitaciones
+#### 1.7.2 Alcances y limitaciones
 
 Alcances:
 
@@ -156,13 +147,13 @@ El sistema registra los datos de la factura de cada cobro (número, NIT o CI, ra
 
 La información sobre los procesos del restaurante se obtiene mediante observación, entrevistas y encuestas, por lo que puede ajustarse en las siguientes iteraciones.
 
-## 1.7.3 Método y metodología de desarrollo
+#### 1.7.3 Metodología de desarrollo
 
 La investigación es de tipo aplicado y descriptivo, y sigue el enfoque del ciclo de vida de desarrollo de sistemas (Kendall & Kendall, 2011), aplicado de forma iterativa. Se utiliza el método analítico-sintético: el proceso de atención del restaurante se descompone en sus partes (reserva, pedido, preparación, cobro, administración) para estudiarlas por separado y luego integrarlas en modelos coherentes.
 
 Como metodología de desarrollo se emplean dos enfoques complementarios. El Análisis Estructurado (Yourdon, 1993) modela el sistema desde los procesos y los datos mediante diagramas de flujo de datos, diccionario de datos y modelo entidad-relación. El enfoque orientado a objetos modela el sistema desde las clases y su comportamiento mediante UML (Booch et al., 2006). Ambos se aplican de forma iterativa e incremental: en cada iteración se levanta información, se analiza, se diseña y se publica un nuevo conjunto de modelos en el blog o sitio web.
 
-## 1.7.4 Técnicas e instrumentos de investigación
+#### 1.7.4 Técnicas e instrumentos de investigación
 
 Las técnicas e instrumentos que se aplicarán para obtener la información se resumen en la tabla siguiente.
 
@@ -184,11 +175,11 @@ Técnicas e instrumentos de recolección de información
 
 Fuente: Elaboración propia.
 
-## 1.7.5 Medios y herramientas
+#### 1.7.5 Medios y herramientas
 
 Para el modelado se utilizan el Lenguaje Unificado de Modelado (UML 2.x) y la notación de diagramas de flujo de datos de Yourdon (1993). Los diagramas se generan con herramientas de diagramación automatizada (Graphviz y Matplotlib), el documento se redacta en un procesador de texto y el avance se publica en un blog o sitio web.
 
-## 1.8 Planificación de actividades
+### 1.8 Planificación de actividades
 
 La planificación se organiza por fases y tareas entre el 24 y el 29 de octubre de 2026. Todo el trabajo, incluido el blog o sitio web con su contenido, se concluye el 29 de octubre de 2026, última fecha del plazo de publicación (27 al 29 de octubre). El 8 de diciembre de 2026 corresponde únicamente a la defensa del proyecto.
 

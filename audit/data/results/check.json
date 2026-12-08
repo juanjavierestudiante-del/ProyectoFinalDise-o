@@ -1,0 +1,36 @@
+
+> popular-cocina-presentacion@1.0.0 check
+> node scripts/check-page.mjs
+
+{
+  "title": "Popular Cocina Boliviana · Sistema de Gestión",
+  "sections": 6,
+  "heroTitle": "Sistema Web de Gestión de Pedidos y Reservas",
+  "scrollWorldHeight": 4680,
+  "scrollScenes": 5,
+  "overflow": false,
+  "navLinks": 6,
+  "structuredTab": "true",
+  "dfdCards": 11,
+  "dictRows": 2,
+  "lightboxCounter": "PROCESO 1.0 · ORIGINAL 3 DE 24",
+  "lightboxVisible": true,
+  "lightboxClosed": true,
+  "oopTab": "true",
+  "classCards": 10,
+  "oopLightbox": "FIGURA 3.2 · ORIGINAL 14 DE 24",
+  "activeSceneTransition": 1,
+  "activeScene": 1,
+  "railScrollDelta": 1890,
+  "railActive": "05 · Escena 05 · El diseño",
+  "systemHref": "https://popular-vite.onrender.com/",
+  "videoDialog": {
+    "title": "Video de presentación",
+    "iframe": "https://www.youtube.com/embed/UqHOM217ZzI"
+  },
+  "consoleErrors": [],
+  "mobileOverflow": false,
+  "mobileMenuVisible": true,
+  "mobileSubmenu": true,
+  "mobileErrors": []
+}

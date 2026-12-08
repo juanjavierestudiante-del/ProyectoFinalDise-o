@@ -21,34 +21,69 @@ export type Diagram = {
   animated?: 'contexto' | 'dfd-0' | 'clases' | 'secuencia-reserva'
 }
 
-const SOURCE_STRUCTURED = 'Blog del proyecto · Parte II · Análisis Estructurado'
+const SOURCE_STRUCTURED = 'Blog del proyecto · Parte II · Análisis y diseño estructurado'
 const SOURCE_OOP = 'Blog del proyecto · Parte III · Análisis y Diseño Orientado a Objetos'
 
 export const structuredDiagramTabs: { id: StructuredTab; label: string; hint: string }[] = [
-  { id: 'ambiental', label: 'Modelo Ambiental', hint: 'Propósito, contexto y acontecimientos' },
-  { id: 'comportamiento', label: 'Modelo de Comportamiento', hint: 'DFD, DER y diccionario de datos' },
+  { id: 'ambiental', label: 'Modelo ambiental (contexto)', hint: 'Propósito, diagrama de contexto y lista de acontecimientos' },
+  { id: 'comportamiento', label: 'Modelo de comportamiento y datos', hint: 'DFD, modelo entidad-relación y diccionario de datos' },
 ]
 
-export const oopDiagramTabs: { id: OopTab; label: string; hint: string }[] = [
-  { id: 'casos-uso', label: 'Casos de Uso', hint: 'Actores y funcionalidades' },
-  { id: 'clases', label: 'Diagrama de Clases', hint: 'Estructura estática y relaciones' },
-  { id: 'secuencia', label: 'Secuencia', hint: 'Interacción entre objetos' },
-  { id: 'estados', label: 'Estados', hint: 'Ciclo de vida de Reserva, Pedido y Mesa' },
-  { id: 'actividades', label: 'Actividades', hint: 'Flujo completo de atención' },
-  { id: 'arquitectura', label: 'Arquitectura', hint: 'Componentes y despliegue' },
+export const oopDiagramTabs: {
+  id: OopTab
+  label: string
+  hint: string
+  section: string
+}[] = [
+  {
+    id: 'casos-uso',
+    label: 'Casos de uso',
+    hint: '3.3 · Modelo de casos de uso: actores y funcionalidades del sistema',
+    section: '3.3',
+  },
+  {
+    id: 'clases',
+    label: 'Clases',
+    hint: '3.4 · Modelo estructural: atributos, métodos y relaciones',
+    section: '3.4',
+  },
+  {
+    id: 'secuencia',
+    label: 'Secuencia',
+    hint: '3.5 · Diagramas de comportamiento · 3.5.1 Diagramas de secuencia',
+    section: '3.5',
+  },
+  {
+    id: 'estados',
+    label: 'Estados',
+    hint: '3.5 · Diagramas de comportamiento · 3.5.2 Diagramas de estados',
+    section: '3.5',
+  },
+  {
+    id: 'actividades',
+    label: 'Actividades',
+    hint: '3.5 · Diagramas de comportamiento · 3.5.3 Diagramas de actividades',
+    section: '3.5',
+  },
+  {
+    id: 'arquitectura',
+    label: 'Arquitectura',
+    hint: '3.6 · Arquitectura del sistema: componentes y despliegue',
+    section: '3.6',
+  },
 ]
 
 export const structuredDiagrams: Diagram[] = [
   {
     id: 'contexto',
-    title: 'Diagrama de Contexto',
+    title: 'Diagrama de contexto',
     group: 'estructurado',
     subgroup: 'ambiental',
     src: '/diagrams/estructurado/contexto.png',
     alt: 'Diagrama de contexto del sistema con los actores Cliente, Mesero, Cocinero, Cajero y Encargado.',
     caption:
       'El sistema se relaciona con Cliente, Mesero, Cocinero, Cajero y Encargado. El cliente solicita reservas; el salón y la cocina intercambian comandas y estados; la caja registra pagos y emite comprobantes.',
-    figure: 'Modelo Ambiental',
+    figure: 'Contexto',
     source: SOURCE_STRUCTURED,
     animated: 'contexto',
   },
@@ -67,14 +102,14 @@ export const structuredDiagrams: Diagram[] = [
   },
   {
     id: 'dfd-1-1',
-    title: 'DFD Nivel 1 · Clientes y Reservas',
+    title: 'DFD Nivel 1 · Clientes y reservas',
     group: 'estructurado',
     subgroup: 'comportamiento',
     src: '/diagrams/estructurado/dfd-1-1.png',
     alt: 'DFD nivel 1 del proceso 1.0, Clientes y Reservas.',
     caption:
       'Descompone la gestión de clientes y reservas: registro de datos, verificación de disponibilidad, confirmación, cancelación y check-in.',
-    figure: 'DFD 1.0',
+    figure: 'Proceso 1.0',
     source: SOURCE_STRUCTURED,
   },
   {
@@ -86,103 +121,103 @@ export const structuredDiagrams: Diagram[] = [
     alt: 'DFD nivel 1 del proceso 2.0, Pedidos.',
     caption:
       'El mesero registra el pedido, se valida el menú y el horario, se genera la comanda y la cocina actualiza el estado de preparación.',
-    figure: 'DFD 2.0',
+    figure: 'Proceso 2.0',
     source: SOURCE_STRUCTURED,
   },
   {
     id: 'dfd-1-3',
-    title: 'DFD Nivel 1 · Facturación y Pagos',
+    title: 'DFD Nivel 1 · Facturación y pagos',
     group: 'estructurado',
     subgroup: 'comportamiento',
     src: '/diagrams/estructurado/dfd-1-3.png',
     alt: 'DFD nivel 1 del proceso 3.0, Facturación y Pagos.',
     caption:
       'El cajero solicita el cobro, se calcula el total, se registra el pago y se emite el comprobante que alimenta el registro de ventas.',
-    figure: 'DFD 3.0',
+    figure: 'Proceso 3.0',
     source: SOURCE_STRUCTURED,
   },
   {
     id: 'dfd-1-4',
-    title: 'DFD Nivel 1 · Menú y Personal',
+    title: 'DFD Nivel 1 · Menú y personal',
     group: 'estructurado',
     subgroup: 'comportamiento',
     src: '/diagrams/estructurado/dfd-1-4.png',
     alt: 'DFD nivel 1 del proceso 4.0, Administrar Menú y Personal.',
     caption:
       'El encargado administra platos, categorías, precios, mesas, empleados y turnos; esa información alimenta a los demás procesos.',
-    figure: 'DFD 4.0',
+    figure: 'Proceso 4.0',
     source: SOURCE_STRUCTURED,
   },
   {
     id: 'dfd-2-1',
-    title: 'DFD Nivel 2 · Registrar Reserva',
+    title: 'DFD Nivel 2 · Registrar reserva',
     group: 'estructurado',
     subgroup: 'comportamiento',
     src: '/diagrams/estructurado/dfd-2-1.png',
     alt: 'DFD nivel 2 del proceso 1.3, Registrar Reserva.',
     caption:
       'Detalle de la reserva: validación de fecha, hora y capacidad, selección de mesa, confirmación y registro del número de reserva.',
-    figure: 'DFD 1.3',
+    figure: 'Proceso 1.3',
     source: SOURCE_STRUCTURED,
   },
   {
     id: 'dfd-2-2',
-    title: 'DFD Nivel 2 · Registrar Pedido',
+    title: 'DFD Nivel 2 · Registrar pedido',
     group: 'estructurado',
     subgroup: 'comportamiento',
     src: '/diagrams/estructurado/dfd-2-2.png',
     alt: 'DFD nivel 2 del proceso 2.1, Registrar Pedido con validación de horario y tres tiempos.',
     caption:
       'Valida el horario y el menú de tres tiempos, registra el detalle con el precio vigente y genera la comanda para cocina.',
-    figure: 'DFD 2.1',
+    figure: 'Proceso 2.1',
     source: SOURCE_STRUCTURED,
   },
   {
     id: 'dfd-2-3',
-    title: 'DFD Nivel 2 · Validar Menú',
+    title: 'DFD Nivel 2 · Validar menú y asignar precio',
     group: 'estructurado',
     subgroup: 'comportamiento',
     src: '/diagrams/estructurado/dfd-2-3.png',
     alt: 'DFD nivel 2 del proceso 2.2, Validar Menú Fijo y Asignar Precio.',
     caption:
       'Verifica que el plato exista, esté disponible y tenga un precio vigente; asigna el precio al detalle del pedido.',
-    figure: 'DFD 2.2',
+    figure: 'Proceso 2.2',
     source: SOURCE_STRUCTURED,
   },
   {
     id: 'dfd-2-4',
-    title: 'DFD Nivel 2 · Generar Factura',
+    title: 'DFD Nivel 2 · Generar factura',
     group: 'estructurado',
     subgroup: 'comportamiento',
     src: '/diagrams/estructurado/dfd-2-4.png',
     alt: 'DFD nivel 2 del proceso 3.1, Generar Factura.',
     caption:
       'Calcula subtotales y total, arma los datos del comprobante y los envía al registro electrónico de ventas.',
-    figure: 'DFD 3.1',
+    figure: 'Proceso 3.1',
     source: SOURCE_STRUCTURED,
   },
   {
     id: 'dfd-2-5',
-    title: 'DFD Nivel 2 · Registrar Pago',
+    title: 'DFD Nivel 2 · Registrar pago',
     group: 'estructurado',
     subgroup: 'comportamiento',
     src: '/diagrams/estructurado/dfd-2-5.png',
     alt: 'DFD nivel 2 del proceso 3.2, Registrar Pago.',
     caption:
       'Distingue pago en efectivo y pago electrónico, calcula el cambio cuando corresponde y registra la transacción.',
-    figure: 'DFD 3.2',
+    figure: 'Proceso 3.2',
     source: SOURCE_STRUCTURED,
   },
   {
     id: 'dfd-2-6',
-    title: 'DFD Nivel 2 · Asignar Cargos',
+    title: 'DFD Nivel 2 · Asignar cargos',
     group: 'estructurado',
     subgroup: 'comportamiento',
     src: '/diagrams/estructurado/dfd-2-6.png',
     alt: 'DFD nivel 2 del proceso 4.3, Asignar Cargos.',
     caption:
       'Asigna empleados a turnos y cargos, y mantiene actualizada la información de personal que usan los demás procesos.',
-    figure: 'DFD 4.3',
+    figure: 'Proceso 4.3',
     source: SOURCE_STRUCTURED,
   },
 ]
@@ -190,7 +225,7 @@ export const structuredDiagrams: Diagram[] = [
 export const oopDiagrams: Diagram[] = [
   {
     id: 'casos-uso',
-    title: 'Diagrama de Casos de Uso',
+    title: 'Diagrama de casos de uso',
     group: 'poo',
     subgroup: 'casos-uso',
     src: '/diagrams/poo/casos-uso.png',
@@ -202,7 +237,7 @@ export const oopDiagrams: Diagram[] = [
   },
   {
     id: 'clases',
-    title: 'Diagrama de Clases',
+    title: 'Diagrama de clases',
     group: 'poo',
     subgroup: 'clases',
     src: '/diagrams/poo/clases.png',
@@ -215,7 +250,7 @@ export const oopDiagrams: Diagram[] = [
   },
   {
     id: 'secuencia-reserva',
-    title: 'Secuencia · Reservar mesa',
+    title: 'Diagrama de secuencia · Reservar mesa',
     group: 'poo',
     subgroup: 'secuencia',
     src: '/diagrams/poo/secuencia-reserva.png',
@@ -228,7 +263,7 @@ export const oopDiagrams: Diagram[] = [
   },
   {
     id: 'secuencia-pedido',
-    title: 'Secuencia · Pedido y cocina',
+    title: 'Diagrama de secuencia · Registrar pedido y preparación en cocina',
     group: 'poo',
     subgroup: 'secuencia',
     src: '/diagrams/poo/secuencia-pedido.png',
@@ -240,7 +275,7 @@ export const oopDiagrams: Diagram[] = [
   },
   {
     id: 'secuencia-cobro',
-    title: 'Secuencia · Cobro y comprobante',
+    title: 'Diagrama de secuencia · Registrar cobro y emitir comprobante',
     group: 'poo',
     subgroup: 'secuencia',
     src: '/diagrams/poo/secuencia-cobro.png',
@@ -252,7 +287,7 @@ export const oopDiagrams: Diagram[] = [
   },
   {
     id: 'estado-reserva',
-    title: 'Estados · Reserva',
+    title: 'Diagrama de estados · Reserva',
     group: 'poo',
     subgroup: 'estados',
     src: '/diagrams/poo/estado-reserva.png',
@@ -264,7 +299,7 @@ export const oopDiagrams: Diagram[] = [
   },
   {
     id: 'estado-pedido',
-    title: 'Estados · Pedido',
+    title: 'Diagrama de estados · Pedido',
     group: 'poo',
     subgroup: 'estados',
     src: '/diagrams/poo/estado-pedido.png',
@@ -276,7 +311,7 @@ export const oopDiagrams: Diagram[] = [
   },
   {
     id: 'estado-mesa',
-    title: 'Estados · Mesa',
+    title: 'Diagrama de estados · Mesa',
     group: 'poo',
     subgroup: 'estados',
     src: '/diagrams/poo/estado-mesa.png',
@@ -288,7 +323,7 @@ export const oopDiagrams: Diagram[] = [
   },
   {
     id: 'actividades-a',
-    title: 'Actividades · Reserva y llegada',
+    title: 'Diagrama de actividades · Parte A: reserva y llegada',
     group: 'poo',
     subgroup: 'actividades',
     src: '/diagrams/poo/actividades-a.png',
@@ -300,7 +335,7 @@ export const oopDiagrams: Diagram[] = [
   },
   {
     id: 'actividades-b',
-    title: 'Actividades · Pedido, cocina y cobro',
+    title: 'Diagrama de actividades · Parte B: pedido, cocina y cobro',
     group: 'poo',
     subgroup: 'actividades',
     src: '/diagrams/poo/actividades-b.png',
@@ -312,7 +347,7 @@ export const oopDiagrams: Diagram[] = [
   },
   {
     id: 'componentes',
-    title: 'Diagrama de Componentes',
+    title: 'Diagrama de componentes',
     group: 'poo',
     subgroup: 'arquitectura',
     src: '/diagrams/poo/componentes.png',
@@ -324,7 +359,7 @@ export const oopDiagrams: Diagram[] = [
   },
   {
     id: 'despliegue',
-    title: 'Diagrama de Despliegue',
+    title: 'Diagrama de despliegue',
     group: 'poo',
     subgroup: 'arquitectura',
     src: '/diagrams/poo/despliegue.png',

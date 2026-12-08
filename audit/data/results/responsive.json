@@ -1,0 +1,330 @@
+[
+  {
+    "width": 1440,
+    "top": {
+      "overflow": false,
+      "navLinks": [
+        {
+          "text": "Carátula",
+          "h": 32
+        },
+        {
+          "text": "Introducción",
+          "h": 32
+        },
+        {
+          "text": "Marco Teórico",
+          "h": 32
+        },
+        {
+          "text": "Análisis y diseño estructurado",
+          "h": 32
+        },
+        {
+          "text": "Modelo orientado a objetos",
+          "h": 32
+        },
+        {
+          "text": "Video y sistema",
+          "h": 32
+        }
+      ],
+      "toggle": "none",
+      "brandText": "block"
+    },
+    "scrolled": {
+      "overflow": false,
+      "brandText": "block",
+      "navItems": 6,
+      "previews": 6,
+      "activePill": "1"
+    }
+  },
+  {
+    "width": 1360,
+    "top": {
+      "overflow": false,
+      "navLinks": [
+        {
+          "text": "Carátula",
+          "h": 32
+        },
+        {
+          "text": "Introducción",
+          "h": 32
+        },
+        {
+          "text": "Marco Teórico",
+          "h": 32
+        },
+        {
+          "text": "Análisis y diseño estructurado",
+          "h": 32
+        },
+        {
+          "text": "Modelo orientado a objetos",
+          "h": 32
+        },
+        {
+          "text": "Video y sistema",
+          "h": 32
+        }
+      ],
+      "toggle": "none",
+      "brandText": "block"
+    },
+    "scrolled": {
+      "overflow": false,
+      "brandText": "block",
+      "navItems": 6,
+      "previews": 6,
+      "activePill": "1"
+    }
+  },
+  {
+    "width": 1280,
+    "top": {
+      "overflow": false,
+      "navLinks": [
+        {
+          "text": "Carátula",
+          "h": 32
+        },
+        {
+          "text": "Introducción",
+          "h": 32
+        },
+        {
+          "text": "Marco Teórico",
+          "h": 32
+        },
+        {
+          "text": "Análisis y diseño estructurado",
+          "h": 32
+        },
+        {
+          "text": "Modelo orientado a objetos",
+          "h": 32
+        },
+        {
+          "text": "Video y sistema",
+          "h": 32
+        }
+      ],
+      "toggle": "none",
+      "brandText": "block"
+    },
+    "scrolled": {
+      "overflow": false,
+      "brandText": "block",
+      "navItems": 6,
+      "previews": 6,
+      "activePill": "1"
+    }
+  },
+  {
+    "width": 1240,
+    "top": {
+      "overflow": false,
+      "navLinks": [
+        {
+          "text": "Carátula",
+          "h": 0
+        },
+        {
+          "text": "Introducción",
+          "h": 0
+        },
+        {
+          "text": "Marco Teórico",
+          "h": 0
+        },
+        {
+          "text": "Análisis y diseño estructurado",
+          "h": 0
+        },
+        {
+          "text": "Modelo orientado a objetos",
+          "h": 0
+        },
+        {
+          "text": "Video y sistema",
+          "h": 0
+        }
+      ],
+      "toggle": "flex",
+      "brandText": "block"
+    },
+    "scrolled": {
+      "overflow": false,
+      "brandText": "block",
+      "navItems": 6,
+      "previews": 6,
+      "activePill": "1"
+    }
+  },
+  {
+    "width": 1024,
+    "top": {
+      "overflow": false,
+      "navLinks": [
+        {
+          "text": "Carátula",
+          "h": 0
+        },
+        {
+          "text": "Introducción",
+          "h": 0
+        },
+        {
+          "text": "Marco Teórico",
+          "h": 0
+        },
+        {
+          "text": "Análisis y diseño estructurado",
+          "h": 0
+        },
+        {
+          "text": "Modelo orientado a objetos",
+          "h": 0
+        },
+        {
+          "text": "Video y sistema",
+          "h": 0
+        }
+      ],
+      "toggle": "flex",
+      "brandText": "block"
+    },
+    "scrolled": {
+      "overflow": false,
+      "brandText": "block",
+      "navItems": 6,
+      "previews": 6,
+      "activePill": "1"
+    }
+  },
+  {
+    "width": 768,
+    "top": {
+      "overflow": false,
+      "navLinks": [
+        {
+          "text": "Carátula",
+          "h": 0
+        },
+        {
+          "text": "Introducción",
+          "h": 0
+        },
+        {
+          "text": "Marco Teórico",
+          "h": 0
+        },
+        {
+          "text": "Análisis y diseño estructurado",
+          "h": 0
+        },
+        {
+          "text": "Modelo orientado a objetos",
+          "h": 0
+        },
+        {
+          "text": "Video y sistema",
+          "h": 0
+        }
+      ],
+      "toggle": "flex",
+      "brandText": "block"
+    },
+    "scrolled": {
+      "overflow": false,
+      "brandText": "block",
+      "navItems": 6,
+      "previews": 6,
+      "activePill": "1"
+    }
+  },
+  {
+    "width": 560,
+    "top": {
+      "overflow": false,
+      "navLinks": [
+        {
+          "text": "Carátula",
+          "h": 0
+        },
+        {
+          "text": "Introducción",
+          "h": 0
+        },
+        {
+          "text": "Marco Teórico",
+          "h": 0
+        },
+        {
+          "text": "Análisis y diseño estructurado",
+          "h": 0
+        },
+        {
+          "text": "Modelo orientado a objetos",
+          "h": 0
+        },
+        {
+          "text": "Video y sistema",
+          "h": 0
+        }
+      ],
+      "toggle": "flex",
+      "brandText": "block"
+    },
+    "scrolled": {
+      "overflow": false,
+      "brandText": "block",
+      "navItems": 6,
+      "previews": 6,
+      "activePill": "1"
+    }
+  },
+  {
+    "width": 390,
+    "top": {
+      "overflow": false,
+      "navLinks": [
+        {
+          "text": "Carátula",
+          "h": 0
+        },
+        {
+          "text": "Introducción",
+          "h": 0
+        },
+        {
+          "text": "Marco Teórico",
+          "h": 0
+        },
+        {
+          "text": "Análisis y diseño estructurado",
+          "h": 0
+        },
+        {
+          "text": "Modelo orientado a objetos",
+          "h": 0
+        },
+        {
+          "text": "Video y sistema",
+          "h": 0
+        }
+      ],
+      "toggle": "flex",
+      "brandText": "block"
+    },
+    "scrolled": {
+      "overflow": false,
+      "brandText": "block",
+      "navItems": 6,
+      "previews": 6,
+      "activePill": "1"
+    }
+  }
+]

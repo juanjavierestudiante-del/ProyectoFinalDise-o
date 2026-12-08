@@ -1,0 +1,101 @@
+{
+  "sections": 6,
+  "navLinks": 6,
+  "navIcons": 6,
+  "navPreviews": 6,
+  "badgeRemoved": true,
+  "brandVisibleTop": true,
+  "navLinkHeights": [
+    32,
+    32,
+    32,
+    32,
+    32,
+    32
+  ],
+  "overflow": false,
+  "previews": [
+    {
+      "index": 0,
+      "visible": true,
+      "width": 210,
+      "height": 130,
+      "quickLinks": 0,
+      "hint": true
+    },
+    {
+      "index": 1,
+      "visible": true,
+      "width": 210,
+      "height": 130,
+      "quickLinks": 0,
+      "hint": true
+    },
+    {
+      "index": 2,
+      "visible": true,
+      "width": 210,
+      "height": 130,
+      "quickLinks": 0,
+      "hint": true
+    },
+    {
+      "index": 3,
+      "visible": true,
+      "width": 210,
+      "height": 130,
+      "quickLinks": 2,
+      "hint": false
+    },
+    {
+      "index": 4,
+      "visible": true,
+      "width": 210,
+      "height": 130,
+      "quickLinks": 6,
+      "hint": false
+    },
+    {
+      "index": 5,
+      "visible": true,
+      "width": 210,
+      "height": 130,
+      "quickLinks": 0,
+      "hint": true
+    }
+  ],
+  "introNav": {
+    "y": 898,
+    "active": "Introducción"
+  },
+  "theoryNav": {
+    "y": 4490,
+    "active": "Marco Teórico"
+  },
+  "coverNav": {
+    "y": 17,
+    "active": "Carátula"
+  },
+  "structuredQuickLink": "true",
+  "structuredActivePill": "1",
+  "structuredMenuClick": "true",
+  "oopQuickLink": "true",
+  "oopMenuClick": "true",
+  "lightbox": "FIGURA 3.3 · CU-03 · ORIGINAL 15 DE 24",
+  "dictionaryRows": 2,
+  "railActive": "05 · Escena 05 · El diseño",
+  "systemHref": "https://popular-vite.onrender.com/",
+  "videoEmbed": "https://www.youtube.com/embed/UqHOM217ZzI",
+  "brandVisibleScrolled": true,
+  "activePillCount": 1,
+  "errors": [],
+  "mobile": {
+    "overflow": false,
+    "brandVisible": true,
+    "badgeRemoved": true,
+    "navLinksVisible": false,
+    "menuVisible": true,
+    "submenuVisible": true,
+    "errors": []
+  }
+}

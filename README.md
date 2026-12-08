@@ -38,7 +38,7 @@ distinta, ajusta `executablePath` en `scripts/check-page.mjs`.
 Toda la configuración editable está en `src/config.ts`:
 
 ```ts
-export const VIDEO_URL = '' // YouTube, Vimeo o MP4
+export const VIDEO_URL = 'https://youtube.com/shorts/UqHOM217ZzI?feature=share'
 export const SYSTEM_URL = 'https://popular-vite.onrender.com/'
 ```
 

@@ -5,6 +5,7 @@ export type TabItem = {
   id: string
   label: string
   hint?: string
+  section?: string
 }
 
 type TabsProps = {
@@ -60,6 +61,11 @@ export function Tabs({ items, value, onChange, label, groupId }: TabsProps) {
             onClick={() => onChange(item.id)}
             title={item.hint}
           >
+            {item.section ? (
+              <span className="tab-section" aria-hidden="true">
+                {item.section}
+              </span>
+            ) : null}
             {item.label}
             {selected ? (
               <motion.span

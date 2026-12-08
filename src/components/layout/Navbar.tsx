@@ -11,6 +11,7 @@ import {
 import { useActiveSection } from '../../hooks/useActiveSection'
 import { useBodyLock } from '../../hooks/useBodyLock'
 import { scrollToSection } from '../../lib/smoothScroll'
+import { NavIcon, NavPreview, type NavSectionId } from '../ui/NavGlyphs'
 
 const SECTION_IDS: string[] = [
   'caratula',
@@ -21,13 +22,31 @@ const SECTION_IDS: string[] = [
   'cierre',
 ]
 
-const sectionLinks = [
-  { id: 'caratula', label: 'Carátula' },
-  { id: 'introduccion', label: 'Introducción' },
-  { id: 'marco-teorico', label: 'Marco Teórico' },
+const sectionLinks: { id: NavSectionId; label: string; hint: string }[] = [
+  {
+    id: 'caratula',
+    label: 'Carátula',
+    hint: 'Portada editorial, integrantes y datos del proyecto.',
+  },
+  {
+    id: 'introduccion',
+    label: 'Introducción',
+    hint: 'Contexto del restaurante, problema y objetivos.',
+  },
+  {
+    id: 'marco-teorico',
+    label: 'Marco Teórico',
+    hint: 'Método, herramientas y stack del sistema.',
+  },
 ]
 
-const closingLinks = [{ id: 'cierre', label: 'Video & Sistema' }]
+const closingLinks: { id: NavSectionId; label: string; hint: string }[] = [
+  {
+    id: 'cierre',
+    label: 'Video y sistema',
+    hint: 'Demostración en video y sistema publicado.',
+  },
+]
 
 export function Navbar() {
   const [scrolled, setScrolled] = useState(false)
@@ -76,23 +95,29 @@ export function Navbar() {
         <div className="container nav-inner">
           <button type="button" className="nav-brand" onClick={() => goTo('caratula')}>
             <img src="/brand/popular-logo.webp" alt="" />
-            <span>Popular · Sistema de Gestión</span>
+            <span className="nav-brand-text">Popular · Sistema de Gestión</span>
+            <span className="sr-only">Ir a la carátula</span>
           </button>
 
           <nav className="nav-links" aria-label="Navegación principal">
             {sectionLinks.map((link) => (
-              <button
-                key={link.id}
-                type="button"
-                className={`nav-link ${active === link.id ? 'is-active' : ''}`}
-                aria-current={active === link.id ? 'page' : undefined}
-                onClick={() => goTo(link.id)}
-              >
-                {link.label}
-              </button>
+              <div className="nav-item" key={link.id}>
+                <button
+                  type="button"
+                  className={`nav-link ${active === link.id ? 'is-active' : ''}`}
+                  aria-current={active === link.id ? 'page' : undefined}
+                  onClick={() => goTo(link.id)}
+                >
+                  <NavIcon id={link.id} />
+                  <span className="nav-link-label">{link.label}</span>
+                </button>
+                <NavPreview id={link.id} hint={link.hint} />
+              </div>
             ))}
 
-            <div className={`nav-dropdown ${openDropdown === 'structured' ? 'is-open' : ''}`}>
+            <div
+              className={`nav-item nav-dropdown ${openDropdown === 'structured' ? 'is-open' : ''}`}
+            >
               <button
                 type="button"
                 className={`nav-link ${active === 'estructurado' ? 'is-active' : ''}`}
@@ -102,7 +127,9 @@ export function Navbar() {
                   setOpenDropdown((current) => (current === 'structured' ? null : 'structured'))
                 }
               >
-                Diseño Estructurado <ChevronDown size={12} />
+                <NavIcon id="estructurado" />
+                <span className="nav-link-label">Análisis y diseño estructurado</span>
+                <ChevronDown size={12} />
               </button>
               <div className="nav-menu" role="menu" aria-label="Submodelos estructurados">
                 {structuredDiagramTabs.map((tab) => (
@@ -117,9 +144,17 @@ export function Navbar() {
                   </button>
                 ))}
               </div>
+              <NavPreview
+                id="estructurado"
+                hint="DFD, modelo entidad-relación y diccionario de datos."
+                quickLinks={[
+                  { label: 'Ambiental', onClick: () => pickStructured('ambiental') },
+                  { label: 'Comportamiento', onClick: () => pickStructured('comportamiento') },
+                ]}
+              />
             </div>
 
-            <div className={`nav-dropdown ${openDropdown === 'oop' ? 'is-open' : ''}`}>
+            <div className={`nav-item nav-dropdown ${openDropdown === 'oop' ? 'is-open' : ''}`}>
               <button
                 type="button"
                 className={`nav-link ${active === 'poo' ? 'is-active' : ''}`}
@@ -127,9 +162,11 @@ export function Navbar() {
                 aria-haspopup="menu"
                 onClick={() => setOpenDropdown((current) => (current === 'oop' ? null : 'oop'))}
               >
-                Modelo POO <ChevronDown size={12} />
+                <NavIcon id="poo" />
+                <span className="nav-link-label">Modelo orientado a objetos</span>
+                <ChevronDown size={12} />
               </button>
-              <div className="nav-menu" role="menu" aria-label="Submodelos POO">
+              <div className="nav-menu" role="menu" aria-label="Submodelos del análisis orientado a objetos">
                 {oopDiagramTabs.map((tab) => (
                   <button
                     key={tab.id}
@@ -142,18 +179,33 @@ export function Navbar() {
                   </button>
                 ))}
               </div>
+              <NavPreview
+                id="poo"
+                hint="Clases, secuencia, estados y arquitectura."
+                quickLinks={[
+                  { label: 'Casos', onClick: () => pickOop('casos-uso') },
+                  { label: 'Clases', onClick: () => pickOop('clases') },
+                  { label: 'Secuencia', onClick: () => pickOop('secuencia') },
+                  { label: 'Estados', onClick: () => pickOop('estados') },
+                  { label: 'Actividades', onClick: () => pickOop('actividades') },
+                  { label: 'Arquitectura', onClick: () => pickOop('arquitectura') },
+                ]}
+              />
             </div>
 
             {closingLinks.map((link) => (
-              <button
-                key={link.id}
-                type="button"
-                className={`nav-link ${active === link.id ? 'is-active' : ''}`}
-                aria-current={active === link.id ? 'page' : undefined}
-                onClick={() => goTo(link.id)}
-              >
-                {link.label}
-              </button>
+              <div className="nav-item" key={link.id}>
+                <button
+                  type="button"
+                  className={`nav-link ${active === link.id ? 'is-active' : ''}`}
+                  aria-current={active === link.id ? 'page' : undefined}
+                  onClick={() => goTo(link.id)}
+                >
+                  <NavIcon id={link.id} />
+                  <span className="nav-link-label">{link.label}</span>
+                </button>
+                <NavPreview id={link.id} hint={link.hint} />
+              </div>
             ))}
           </nav>
 
@@ -192,7 +244,7 @@ export function Navbar() {
               setMobileGroup((current) => (current === 'structured' ? null : 'structured'))
             }
           >
-            Diseño Estructurado <ChevronDown size={18} />
+            Análisis y diseño estructurado <ChevronDown size={18} />
           </button>
           {mobileGroup === 'structured' ? (
             <div className="nav-mobile-sub">
@@ -212,7 +264,7 @@ export function Navbar() {
             aria-expanded={mobileGroup === 'oop'}
             onClick={() => setMobileGroup((current) => (current === 'oop' ? null : 'oop'))}
           >
-            Modelo POO <ChevronDown size={18} />
+            Modelo orientado a objetos <ChevronDown size={18} />
           </button>
           {mobileGroup === 'oop' ? (
             <div className="nav-mobile-sub">
@@ -227,7 +279,7 @@ export function Navbar() {
 
         <div className="nav-mobile-group">
           <button type="button" className="nav-mobile-link" onClick={() => goTo('cierre')}>
-            Video & Sistema
+            Video y sistema
           </button>
         </div>
 

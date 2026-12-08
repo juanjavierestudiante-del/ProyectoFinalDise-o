@@ -1,0 +1,119 @@
+{
+  "innerWidth": 390,
+  "docScrollWidth": 390,
+  "bodyScrollWidth": 390,
+  "offenders": [
+    {
+      "tag": "IMG",
+      "cls": "",
+      "left": -3,
+      "right": 393,
+      "width": 396,
+      "text": ""
+    },
+    {
+      "tag": "DIV",
+      "cls": "marquee-track",
+      "left": 6,
+      "right": 2059,
+      "width": 2053,
+      "text": "Dirección · Calle Murillo 826Horario · 1"
+    },
+    {
+      "tag": "SPAN",
+      "cls": "",
+      "left": 295,
+      "right": 488,
+      "width": 193,
+      "text": "Horario · 12:00–14:30"
+    },
+    {
+      "tag": "SPAN",
+      "cls": "",
+      "left": 530,
+      "right": 750,
+      "width": 220,
+      "text": "Reservas · No disponibles"
+    },
+    {
+      "tag": "SPAN",
+      "cls": "",
+      "left": 792,
+      "right": 1012,
+      "width": 220,
+      "text": "Menú · 3 tiempos, semanal"
+    },
+    {
+      "tag": "SPAN",
+      "cls": "",
+      "left": 1054,
+      "right": 1301,
+      "width": 247,
+      "text": "Dirección · Calle Murillo 826"
+    },
+    {
+      "tag": "SPAN",
+      "cls": "",
+      "left": 1343,
+      "right": 1535,
+      "width": 193,
+      "text": "Horario · 12:00–14:30"
+    },
+    {
+      "tag": "SPAN",
+      "cls": "",
+      "left": 1577,
+      "right": 1797,
+      "width": 220,
+      "text": "Reservas · No disponibles"
+    },
+    {
+      "tag": "SPAN",
+      "cls": "",
+      "left": 1839,
+      "right": 2059,
+      "width": 220,
+      "text": "Menú · 3 tiempos, semanal"
+    },
+    {
+      "tag": "IMG",
+      "cls": "",
+      "left": -12,
+      "right": 402,
+      "width": 413,
+      "text": ""
+    },
+    {
+      "tag": "IMG",
+      "cls": "",
+      "left": -12,
+      "right": 402,
+      "width": 413,
+      "text": ""
+    },
+    {
+      "tag": "IMG",
+      "cls": "",
+      "left": -12,
+      "right": 402,
+      "width": 413,
+      "text": ""
+    },
+    {
+      "tag": "IMG",
+      "cls": "",
+      "left": -12,
+      "right": 402,
+      "width": 413,
+      "text": ""
+    },
+    {
+      "tag": "IMG",
+      "cls": "",
+      "left": -12,
+      "right": 402,
+      "width": 413,
+      "text": ""
+    }
+  ]
+}

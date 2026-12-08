@@ -1,10 +1,6 @@
-## GENERALIDADES Y MARCO TEÓRICO
+## 3. Análisis y diseño orientado a objetos
 
-## ANALISIS Y DISEÑO ESTRUCTURADO
-
-## ANÁLISIS Y DISEÑO ORIENTADO A OBJETOS
-
-## Introducción al paradigma y justificación de su aplicación
+### 3.1 Introducción al paradigma y justificación de su aplicación
 
 El presente proyecto se desarrolla bajo el paradigma del Análisis y Diseño Orientado a Objetos (POO), utilizando el Lenguaje Unificado de Modelado (UML) como estándar para representar la solución. A diferencia del enfoque estructurado (Punto II), que descompone el sistema en procesos y flujos de datos, este paradigma modela el sistema como un conjunto de objetos autónomos (con atributos y métodos) que colaboran entre sí mediante el envío de mensajes, reflejando de manera natural la realidad operativa del Restaurante Popular Cocina Boliviana.
 
@@ -42,9 +38,9 @@ Niveles del modelado orientado a objetos y diagramas utilizados
 
 | Diseño de arquitectura | ¿Cómo se organiza y se instala el sistema? | Diagramas de componentes y de despliegue |
 
-## Actores y requisitos del sistema
+### 3.2 Actores y requisitos del sistema
 
-## Identificación de actores
+#### 3.2.1 Identificación de actores
 
 Los actores se identificaron a partir de la descripción de la operación del restaurante y de las tablas del modelo de datos que representan personas:
 
@@ -64,7 +60,7 @@ Actores del sistema
 
 | Jefe de turno | Empleado que supervisa la operación de un turno y cobra. | Cobrar, emitir el comprobante y controlar turnos, menú, mesas y reportes. |
 
-## Requisitos funcionales
+#### 3.2.2 Requisitos funcionales
 
 Tabla 3.3
 
@@ -102,7 +98,7 @@ Requisitos funcionales
 
 | RF-14 | Autenticar usuarios y restringir las funciones según su rol. | Seguridad de la información |
 
-## Requisitos no funcionales
+#### 3.2.3 Requisitos no funcionales
 
 Tabla 3.4
 
@@ -126,21 +122,21 @@ Requisitos no funcionales
 
 | Compatibilidad | Funcionamiento en los navegadores web actuales sin instalar programas adicionales. |
 
-## Modelo de casos de uso
+### 3.3 Modelo de casos de uso
 
 Figura 3.1
 
 Diagrama de casos de uso del sistema web del restaurante Popular Cocina Boliviana
 
-## Modelo de análisis: diagrama de clases
+### 3.4 Modelo estructural: diagrama de clases
 
 Figura 3.2
 
 Diagrama de clases del sistema del restaurante Popular Cocina Boliviana
 
-## Modelo dinámico: interacción, estados y actividades
+### 3.5 Diagramas de comportamiento: interacción, estados y actividades
 
-## Diagramas de secuencia
+#### 3.5.1 Diagramas de secuencia
 
 Figura 3.3
 
@@ -160,7 +156,7 @@ Diagrama de secuencia: Registrar cobro y emitir comprobante (CU-13, CU-14)
 
 El ControladorPago solicita al Pedido su total mediante calcularTotal(), que suma los subtotales de sus detalles. Según la forma de pago se crea un PagoEfectivo (que calcula el cambio) o un PagoElectronico (que guarda los datos de la transacción). Luego el pedido se cierra, la mesa se libera y la venta se envía al registro electrónico existente, que devuelve el número de comprobante. Con esta conexión se elimina el reproceso de digitar la venta por segunda vez.
 
-## Diagramas de estados
+#### 3.5.2 Diagramas de estados de Reserva, Pedido y Mesa
 
 Figura 3.6
 
@@ -180,7 +176,7 @@ El pedido se registra, pasa a en preparación cuando el cocinero empieza, a list
 
 La mesa está libre por defecto. Una reserva confirmada la pasa a reservada; al llegar el cliente (o si llega sin reserva) queda ocupada; al pagarse el pedido vuelve a libre. Si la reserva se cancela o el cliente no asiste, la mesa reservada también vuelve a libre. Este diagrama es la base del panel de estado de mesas del mesero (CU-08).
 
-## Diagrama de actividades
+#### 3.5.3 Diagramas de actividades: reserva, pedido y cobro
 
 Figura 3.9
 
@@ -192,7 +188,7 @@ Diagrama de actividades, parte B: pedido, preparación y cobro
 
 En la parte A, el cliente solicita la reserva y el sistema decide automáticamente si hay mesa; si no la hay, propone otro horario y el ciclo se repite. Al llegar, el mesero verifica la reserva y la mesa pasa a ocupada. En la parte B, el pedido registrado aparece sin intermediarios en la pantalla de cocina, el cocinero marca los platos listos, el mesero los sirve y, si el cliente pide más, se vuelve a registrar un pedido (bucle). Cuando el cliente termina, el jefe de turno cobra, el sistema emite el comprobante, registra la venta y libera la mesa.
 
-## Diseño de la arquitectura del sistema
+### 3.6 Arquitectura del sistema
 
 La arquitectura elegida es una aplicación web en tres capas, porque el proyecto propone un sistema web (sección 1.5), debe usarse desde distintos dispositivos del salón y la cocina, y requiere que los datos estén centralizados.
 
@@ -210,7 +206,7 @@ Capas de la arquitectura
 
 | Datos | Base de datos relacional con las 17 tablas del modelo entidad-relación. | Garantiza la integridad con claves foráneas y centraliza la información. |
 
-## Diagrama de componentes
+#### 3.6.1 Diagrama de componentes
 
 Figura 3.11
 
@@ -218,7 +214,7 @@ Diagrama de componentes del sistema
 
 Todas las peticiones de los paneles pasan primero por el componente de control de acceso, que valida el usuario y su rol. Las líneas punteadas entre módulos indican dependencias: Pedidos usa las mesas gestionadas por Reservas; Cocina actualiza el estado de los pedidos; Pagos cierra el pedido y envía la venta al registro electrónico de ventas existente, que se conserva y se integra en lugar de reemplazarse.
 
-## Diagrama de despliegue
+#### 3.6.2 Diagrama de despliegue
 
 Figura 3.12
 

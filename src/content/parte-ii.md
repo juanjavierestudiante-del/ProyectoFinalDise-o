@@ -1,29 +1,33 @@
-### ANÁLISIS ESTRUCTURADO : POPULAR COCINA BOLIVIANA
+## Análisis y diseño estructurado
 
-MODELO AMBIENTAL (Diagrama de Contexto)
+## Modelo ambiental
 
-### DFD NIVEL 0
+### Diagrama de contexto
 
-### DFD NIVEL 1
+## Modelo de comportamiento y datos
 
-DFD Nivel 1 - Proceso 1.0 (Clientes y Reservas)
+### DFD Nivel 0
 
-DFD Nivel 1 - Proceso 2.0 (Pedidos)
+### DFD Nivel 1
 
-DFD Nivel 1 - Proceso 3.0 (Facturación y Pagos)
+#### Proceso 1.0 · Clientes y reservas
 
-DFD Nivel 1 - Proceso 4.0 (Administrar Menú y Personal)
+#### Proceso 2.0 · Pedidos
 
-### DFD NIVEL 2
+#### Proceso 3.0 · Facturación y pagos
 
-Nivel 2 del Proceso 1.3 (Registrar Reserva)
+#### Proceso 4.0 · Menú y personal
 
-Nivel 2 del Proceso 2.1 (Registrar Pedido - Validación de Horario y 3 Tiempos)
+### DFD Nivel 2
 
-Nivel 2 del Proceso 2.2 (Validar Menú Fijo / Asignar Precio)
+#### Proceso 1.3 · Registrar reserva
 
-Nivel 2 del Proceso 3.1 (Generar Factura)
+#### Proceso 2.1 · Registrar pedido (validación de horario y tres tiempos)
 
-Nivel 2 del Proceso 3.2 (Registrar Pago)
+#### Proceso 2.2 · Validar menú fijo y asignar precio
 
-Nivel 2 del Proceso 4.3 (Asignar Cargos)
+#### Proceso 3.1 · Generar factura
+
+#### Proceso 3.2 · Registrar pago
+
+#### Proceso 4.3 · Asignar cargos

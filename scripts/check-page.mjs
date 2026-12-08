@@ -44,11 +44,11 @@ await page.getByRole('button', { name: /Marco Teórico/i }).first().click()
 await page.waitForTimeout(1000)
 await page.screenshot({ path: `${OUT}/01c-theory.png` })
 
-await page.getByRole('button', { name: /Diseño Estructurado/i }).first().click()
-await page.getByRole('menuitem', { name: /Modelo de Comportamiento/i }).click()
+await page.getByRole('button', { name: /Estructurado/i }).first().click()
+await page.getByRole('menuitem', { name: /Modelo de comportamiento y datos/i }).click()
 await page.waitForTimeout(1200)
 report.structuredTab = await page
-  .getByRole('tab', { name: 'Modelo de Comportamiento' })
+  .getByRole('tab', { name: 'Modelo de comportamiento y datos' })
   .getAttribute('aria-selected')
 report.dfdCards = await page.locator('#estructurado .diagram-card').count()
 const dictInput = page.locator('#estructurado input[placeholder*="Buscar"]')
@@ -68,11 +68,11 @@ await page.keyboard.press('Escape')
 await page.waitForTimeout(300)
 report.lightboxClosed = (await page.locator('.lightbox').count()) === 0
 
-await page.getByRole('button', { name: /Modelo POO/i }).first().click()
-await page.getByRole('menuitem', { name: /Diagrama de Clases/i }).click()
+await page.getByRole('button', { name: /Modelo orientado a objetos/i }).first().click()
+await page.getByRole('menuitem', { name: /Clases/i }).click()
 await page.waitForTimeout(1200)
 report.oopTab = await page
-  .getByRole('tab', { name: 'Diagrama de Clases' })
+  .getByRole('tab', { name: 'Clases' })
   .getAttribute('aria-selected')
 report.classCards = await page.locator('#poo .card button, #poo button.card').count()
 await page.locator('#poo .diagram-feature button', { hasText: 'Ver original' }).first().click()
@@ -118,9 +118,12 @@ await page.evaluate(() => {
 await page.waitForTimeout(900)
 report.systemHref = await page.locator('#cierre a[href*="popular-vite"]').first().getAttribute('href')
 await page.screenshot({ path: `${OUT}/06-cierre.png` })
-await page.getByRole('button', { name: /Ver estado del video/i }).last().click()
+await page.getByRole('button', { name: /Reproducir video/i }).last().click()
 await page.waitForTimeout(300)
-report.videoDialog = await page.locator('[role="dialog"]').innerText()
+report.videoDialog = {
+  title: await page.locator('[role="dialog"] h2').innerText(),
+  iframe: await page.locator('[role="dialog"] iframe').getAttribute('src'),
+}
 await page.screenshot({ path: `${OUT}/06b-video-dialog.png` })
 await page.keyboard.press('Escape')
 await page.waitForTimeout(300)
@@ -145,7 +148,7 @@ await mobile.screenshot({ path: `${OUT}/07-mobile.png` })
 await mobile.locator('.nav-toggle').click()
 await mobile.waitForTimeout(300)
 report.mobileMenuVisible = await mobile.locator('#mobile-menu').isVisible()
-await mobile.getByRole('button', { name: /Diseño Estructurado/i }).last().click()
+await mobile.getByRole('button', { name: /Estructurado/i }).last().click()
 await mobile.waitForTimeout(300)
 report.mobileSubmenu = await mobile.locator('#mobile-menu .nav-mobile-sub').isVisible()
 await mobile.screenshot({ path: `${OUT}/08-mobile-menu.png` })

@@ -20,7 +20,7 @@ export function DiagramCard({
         <img src={diagramThumb(diagram)} alt={diagram.alt} loading="lazy" decoding="async" />
       </div>
       <div className="diagram-body">
-        <div className="flex items-start justify-between gap-4">
+        <div className="diagram-card-head flex items-start justify-between gap-4">
           <h3>{diagram.title}</h3>
           <span className="badge badge-gold">{diagram.figure ?? 'Diagrama'}</span>
         </div>

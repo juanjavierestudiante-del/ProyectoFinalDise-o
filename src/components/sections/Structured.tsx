@@ -142,7 +142,7 @@ function ComportamientoPanel({ onOpen, onDetail }: PanelProps) {
       <div>
         <div className="theory-block-head">
           <h3>DFD Nivel 1</h3>
-          <span>04 procesos · Clientes, Pedidos, Pagos y Administración</span>
+          <span>04 procesos · Clientes y reservas · Pedidos · Facturación y pagos · Menú y personal</span>
         </div>
         <div className="diagram-grid">
           {dfd1.map((diagram, index) => (
@@ -169,7 +169,7 @@ function ComportamientoPanel({ onOpen, onDetail }: PanelProps) {
 
       <div>
         <div className="theory-block-head">
-          <h3>DER + Diccionario de Datos</h3>
+          <h3>Modelo entidad-relación y diccionario de datos</h3>
           <span className="badge badge-terra">Síntesis · no publicado en el blog</span>
         </div>
         <div className="grid gap-6 xl:grid-cols-[1.1fr_0.9fr]">
@@ -253,7 +253,7 @@ export function Structured() {
       <div className="container">
         <SectionHeader
           index="04"
-          eyebrow="04 · Diseño estructurado"
+          eyebrow="04 · Análisis y diseño estructurado"
           title={
             <>
               Procesos, datos y acontecimientos.
@@ -273,7 +273,7 @@ export function Structured() {
           items={structuredDiagramTabs}
           value={structuredTab}
           onChange={(id) => setStructuredTab(id as StructuredTab)}
-          label="Submodelos del diseño estructurado"
+          label="Submodelos del análisis y diseño estructurado"
           groupId="structured"
         />
 
@@ -316,7 +316,7 @@ export function Structured() {
       <DetailModal
         open={docOpen}
         onClose={() => setDocOpen(false)}
-        title="Parte II · Análisis y Diseño Estructurado"
+        title="Parte II · Análisis y diseño estructurado"
         subtitle="Texto completo y referencia a los diagramas"
         markdown={parteII}
         sourceUrl={DOC_URLS.parteII}

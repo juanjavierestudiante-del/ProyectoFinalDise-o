@@ -1,0 +1,91 @@
+{
+  "existingScript": [
+    {
+      "label": "home",
+      "violations": []
+    },
+    {
+      "label": "structured",
+      "violations": []
+    },
+    {
+      "label": "oop",
+      "violations": []
+    },
+    {
+      "label": "lightbox",
+      "violations": []
+    }
+  ],
+  "featureScans": [
+    {
+      "tab": "Casos de uso",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 2,
+          "targets": [
+            ".diagram-body > .badge-gold.badge",
+            ".diagram-body > .mt-3"
+          ]
+        }
+      ],
+      "passes": 31,
+      "incomplete": 2
+    },
+    {
+      "tab": "Clases",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 3,
+          "targets": [
+            ".diagram-body > .badge-gold.badge",
+            ".diagram-body > .mt-3:nth-child(3)",
+            ".text-\\[11px\\].mt-3.text-\\[var\\(--muted-light\\)\\]"
+          ]
+        }
+      ],
+      "passes": 31,
+      "incomplete": 2
+    },
+    {
+      "tab": "Secuencia",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 2,
+          "targets": [
+            ".diagram-body > .badge-gold.badge",
+            ".diagram-body > .mt-3"
+          ]
+        }
+      ],
+      "passes": 31,
+      "incomplete": 2
+    }
+  ],
+  "structuredFeatureScan": {
+    "violations": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "nodes": 2,
+        "targets": [
+          ".diagram-body > .badge-gold.badge",
+          ".diagram-body > .mt-3"
+        ]
+      }
+    ],
+    "passes": 31,
+    "incomplete": 2
+  },
+  "note": "Los escaneos «feature» desplazan el diagrama destacado al viewport antes de ejecutar axe; el script existente no lo hace y por eso no detecta el contraste."
+}

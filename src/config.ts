@@ -1,13 +1,12 @@
 /**
  * Configuración central de la presentación.
  *
- * VIDEO_URL: déjalo vacío hasta tener el enlace definitivo. Acepta YouTube,
- * Vimeo o un MP4 directo. La tarjeta muestra un estado "próximamente" mientras
- * esté vacío.
+ * VIDEO_URL: enlace del video de presentación. Acepta YouTube, Vimeo o un MP4
+ * directo. Si se deja vacío, la tarjeta muestra el estado "próximamente".
  *
  * SYSTEM_URL: sistema web publicado del proyecto.
  */
-export const VIDEO_URL = ''
+export const VIDEO_URL = 'https://youtube.com/shorts/UqHOM217ZzI?feature=share'
 
 export const SYSTEM_URL = 'https://popular-vite.onrender.com/'
 
