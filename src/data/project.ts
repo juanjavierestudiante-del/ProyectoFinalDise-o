@@ -6,7 +6,7 @@ export const cover = {
   subtitle: 'para el Restaurante Popular Cocina Boliviana',
   company: 'Restaurante Popular Cocina Boliviana',
   subject: 'Análisis y Diseño de Sistemas',
-  teacher: 'M. Sc Miguel Costaña Mier',
+  teacher: 'M. Sc Miguel Cotaña Mier',
   year: '2026',
   city: 'La Paz — Bolivia',
   address: 'Calle Murillo 826, La Paz',

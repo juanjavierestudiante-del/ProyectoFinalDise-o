@@ -14,7 +14,7 @@ Restaurante Popular Cocina Boliviana
 
 ### MATERIA: ANÁLISIS Y DISEÑO DE SISTEMAS
 
-DOCENTE:  M. Sc Miguel Costaña Mier
+DOCENTE:  M. Sc Miguel Cotaña Mier
 
 ### ESTUDIANTES:
 
